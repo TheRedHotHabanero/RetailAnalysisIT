@@ -29,6 +29,8 @@ python3 scripts/prepare_regional_data.py
 
 The script uses the saved source responses and writes `data/processed/italian_retail_regions_2023.csv`. See `data/README.md` for sources, definitions and territorial code matching.
 
+To check the prepared data without modifying it, run `python3 scripts/check_regional_data.py`.
+
 ## Build the report
 
 Install `latexmk`, XeLaTeX, and the LaTeX packages used by the report, then run from the project root:

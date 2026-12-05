@@ -23,3 +23,15 @@ any official datasets about trade sector during the last 6 years."
 7. "Do the same for data/raw/istat_asia_retail.xml so that I can easily view the data directly in VS Code."
 
 8. "Let's add a brief description to the Dataset section of the report explaining what was done with the two source datasets and what the resulting dataset contains. Add this prompt to AI_PROMPTS.md too."
+
+9. "Let's carry out the research in line with what has already been written, starting with descriptive statistics. What should I analyse? I have never done this before. Add this prompt to the Markdown file."
+
+10. "Create a python script to check if the table has 21 italian areas without duplications, check 
+that everything reffer to 2023 because the second datasets has obly this one, and that 
+required values are not NA, also check that the data are adequate. the number of all enterprises should be 
+bigger than the amount of small enterpeises, gdp is positive, etc. Run the script and write the results 
+straight to report in "methods" section. also add this prompt to md file."
+
+11. "Look at what I wrote about the descriptive part and suggest a plan for analysis. I want to use Matplotlib and other basic libraries, and NumPy or pandas if needed."
+
+12. "Prepare a starter script for descriptive statistics. I will implement the functions myself, provide the structure for me to fill in. Also add the last few prompts to the Markdown file."

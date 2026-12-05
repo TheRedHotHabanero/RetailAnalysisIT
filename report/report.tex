@@ -21,7 +21,6 @@
         \end{minipage}%
     }\par
     \vspace{0.9cm}
-    {\large Department of Social and Political Sciences\par}
     \vspace{1.6cm}
     {\Large Programming for Social Data Science\par}
     \vspace{1.5cm}
@@ -150,11 +149,6 @@ should be higher or lower in territories with higher GDP per capita. And as an i
 student that just started to understand what is happening in Italy, I do not have any prior 
 knowledge about it, so I will not make any assumptions about the direction of the association.
 
-To examine this hypothesis, I will first compare the variables using descriptive
-statistics and a scatter plot, and then assess their association using a simple linear
-model, provided that inspection of the data supports its use. The analysis will consider
-uncertainty and potentially influential observations.
-
 
 \section{Dataset}
 
@@ -177,6 +171,35 @@ enterprise counts, calculated percentage, GDP per capita and any observation sta
 supplied by the sources.
 
 \section{Method}
+
+To examine hypothesis mentioned in the research statement section, I will first compare 
+the variables using descriptive
+statistics and a scatter plot, and then assess their association using a simple linear
+model, provided that inspection of the data supports its use.
+
+\subsection{Data validation}
+
+Before the statistical analysis, the prepared dataset was checked using
+\texttt{scripts/check\_regional\_data.py}. The checks confirmed that it contains the
+21 expected territorial units, with no duplicate territory names or source codes, and
+that all observations refer to 2023. No values were missing in the required identifiers
+or analysis variables. Enterprise counts were non-negative, the total was positive and
+the number of enterprises with 0--9 persons employed did not exceed the total. The
+reported percentages were between 0 and 100 and agreed with the counts, allowing for
+rounding; GDP per capita was positive. No observation status codes were supplied for
+the selected enterprise counts or GDP values. These checks do not independently verify
+the accuracy of the source data or the territorial code correspondence.
+
+\subsection{Descriptive statistics and scatter plot}
+
+Now, when we are sure that the data is valid, we can start to analyze it. 
+The first step is to calculate descriptive statistics for the two variables 
+of interest: the percentage of retail enterprises with 0-9 persons employed 
+and GDP per capita. This will provide an overview of the distribution 
+of these variables across the 21 territories.
+
+
+
 
 \section{Results and Findings}
 
