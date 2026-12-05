@@ -27,3 +27,6 @@ __pycache__/
 
 # Local editor settings.
 .vscode/
+
+# Local handover notes for future agent sessions.
+AGENTS.md

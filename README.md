@@ -1,12 +1,12 @@
-# Small Retail Enterprises in Italy: A European Comparison
+# Small Retail Enterprises in Italy: A Regional Comparison
 
 Course project for **Programming for Social Data Science** at the University of Milan.
 
 ## Research question
 
-How is GDP per capita associated with the share of small enterprises in retail trade across European countries, and how does Italy compare with the pattern observed across those countries?
+How is regional GDP per capita associated with the share of retail enterprises employing fewer than 10 persons across Italian regions?
 
-The definition of small enterprises, data sources, years, and countries are provisional and subject to verification. The analysis will examine associations, not causal effects.
+The analysis uses 2023 observations for 19 regions and the autonomous provinces of Trento and Bolzano/Bozen. It will examine associations, not causal effects.
 
 ## Repository contents
 
@@ -15,9 +15,19 @@ The definition of small enterprises, data sources, years, and countries are prov
 - `report/build.sh` — report build script.
 - `report.pdf` — compiled report.
 - `AI_PROMPTS.md` — selected AI prompts translated into English.
-- `.vscode/settings.json` — LaTeX Workshop build configuration.
+- `data/` — raw source responses and the prepared regional dataset.
+- `scripts/prepare_regional_data.py` — reproducible data preparation.
+- `eurostat_dataset/Annexes/` — previously downloaded background documentation.
 
-The course instructions and their translation are kept locally and excluded from Git. Data and analysis code have not yet been added.
+The course instructions and their translation are kept locally and excluded from Git. The statistical analysis has not yet been implemented.
+
+## Prepare the data
+
+```bash
+python3 scripts/prepare_regional_data.py
+```
+
+The script uses the saved source responses and writes `data/processed/italian_retail_regions_2023.csv`. See `data/README.md` for sources, definitions and territorial code matching.
 
 ## Build the report
 

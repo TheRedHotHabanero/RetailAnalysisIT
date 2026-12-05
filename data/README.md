@@ -1,0 +1,7 @@
+# Regional data
+
+- `raw/istat_asia_retail.xml`: ISTAT ASIA active enterprises, ATECO 2007 division 47, total and 0–9 persons employed, all legal forms, employees and craft statuses. The response includes all available territories and years returned by the service; the preparation script selects 2023. [Dataflow](https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/183_277_DF_DICA_ASIAUE1P_5/1.0); [saved-query URL](https://esploradati.istat.it/SDMXWS/rest/data/183_277_DF_DICA_ASIAUE1P_5/A..AENTN.47.W0_9+TOTAL.TOT.9.9?startPeriod=2023&endPeriod=2023). Accessed 5 December 2026.
+- `raw/eurostat_regional_gdp_2023.json`: Eurostat `nama_10r_2gdp`, GDP in current euros per inhabitant, 2023. [Dataset](https://doi.org/10.2908/NAMA_10R_2GDP); [saved-query URL](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?unit=EUR_HAB&time=2023). Accessed 5 December 2026.
+- `processed/italian_retail_regions_2023.csv`: the two sources matched by territory, prepared with `python3 scripts/prepare_regional_data.py`.
+
+The 21 units comprise 19 regions and Bolzano/Bozen and Trento separately; the combined Trentino-Alto Adige aggregate is excluded to avoid double counting. ISTAT codes ITD1–ITD5 and ITE1–ITE4 correspond to Eurostat codes ITH1–ITH5 and ITI1–ITI4 respectively; other selected codes match. Enterprise counts refer to enterprise location, not the location of each shop, and 0–9 persons employed does not establish independent ownership. The CSV retains observation status codes when supplied. GDP is not adjusted for regional price differences.

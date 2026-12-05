@@ -27,7 +27,7 @@
     \vspace{1.5cm}
     {\LARGE\bfseries Project Report\par}
     \vspace{0.5cm}
-    {\large Small Retail Enterprises in Italy: A European Comparison\par}
+    {\large Small Retail Enterprises in Italy: A Regional Comparison\par}
     \vfill
     {\large Karina Lirisman\par}
     \vspace{0.3cm}
@@ -62,11 +62,11 @@ The first question that came to my mind was about small enterprises in Italy, si
  comes to analyzing economic aspects.
 
 I am convinced that this topic is important for the EU, because small enterprises are a big part
-of the European economy. According to Eurostat (n.d.-e) [\ref{ref:eurostat-trade}], in 2023,
+of the European economy. According to Eurostat (n.d.-b) [\ref{ref:eurostat-trade}], in 2023,
 93.7\% of enterprises in the EU's distributive trade sector had fewer than 10 persons employed.
 This figure refers to the number of enterprises in a sector that includes wholesale and retail trade
 and the repair of motor vehicles and motorcycles, not to the whole economy or to economic output.
-It is therefore important to understand how small enterprises are distributed across different countries.
+It is therefore important to understand how small enterprises are distributed across Italian regions.
 And, of course, the recent news about protests 
 in France and Italy made me think more about it. I think that it is harder for a small or micro enterprises to survive after protests, 
 they could be damaged or even closed.
@@ -82,16 +82,13 @@ in finding the right literature for this research. So that I decided to start fr
 that can be used to check my question, and only after to study some literature that could 
 be useful for my research.
 
-I chekced for only official datasets from Eurostat, because I think that they are the most reliable 
-sources of data. I will tell more about it in the relevant section of this report. 
-Eurostat review about trade was read first to understand some statistical definitions. But it came 
-out that it is also useful to find additional literature, researches and overviews.
+I started by looking for official statistical data and then searched for literature that could help contextualise the research question. The analysis uses data from ISTAT and Eurostat, described in the dataset section. The Eurostat review of trade also helped clarify statistical definitions.
 
 The Eurostat review describes the structure of distributive trade in the EU by country 
 and enterprise size. It reports that, in 2023, enterprises with fewer than 10 persons 
 employed represented 93.7\% of enterprises in this sector, while enterprises with 250 
 or more persons employed accounted for 9.8 million jobs and 600 billion euros in value 
-added (Eurostat, n.d.-e) [\ref{ref:eurostat-trade}]. These figures show that the share of 
+added (Eurostat, n.d.-b) [\ref{ref:eurostat-trade}]. These figures show that the share of 
 enterprises and their contribution to employment or value added are different measures. 
 The review covers wholesale and retail trade and motor vehicle trade and repair, 
 rather than retail trade alone.
@@ -113,30 +110,40 @@ examines a reform introduced in the late 1990s. At the European level, the
 OECD (2026) [\ref{ref:oecd}] examined the digital and environmental transitions facing small 
 retailers and reports that approximately 95\% of EU retail firms were micro-enterprises in 2023.
 
-These studies address regulatory differences within Italy, whereas this project iss going to examine a 
-cross-country association between GDP per capita and the share of retail enterprises 
-with fewer than 10 persons employed (this number was also taken from Eurostat review, where they 
-define what is considered a micro-enterprise). The Eurostat review provides descriptive context, 
-but does not estimate this specific association. This comparison does not establish 
-that the research question is new: related work may exist somewhere, but was not found by me.
+The Italian studies address regulatory differences, whereas this project examines the 
+association between regional GDP per capita and the share of retail enterprises with 
+fewer than 10 persons employed across Italian regions. The Eurostat review provides 
+descriptive context but does not estimate this specific association. This does not 
+establish that the question is new. The analysis is exploratory and cannot identify causal effects.
 
 
 \section{Research Statement}
 
-This project examines the prevalence of small enterprises in retail trade across European 
-countries, with particular attention to Italy. The proposed research question is:
+This project examines the prevalence of small enterprises in retail trade across Italian regions. 
+The proposed research question is:
 
 \begin{quote}
-How is GDP per capita associated with the share of small enterprises in retail trade 
-across European countries, and how does Italy compare with the pattern 
-observed across those countries?
+How is regional GDP per capita associated with the share of retail enterprises employing 
+fewer than 10 persons across Italian regions?
 \end{quote}
 
-For this study, small enterprises are provisionally defined as enterprises with fewer than 
-10 persons employed as it was mentioned in the Eurostat review (Eurostat, n.d.-e) [\ref{ref:eurostat-trade}].
+For this study, enterprises with fewer than 10 persons employed are referred to as 
+micro-enterprises, following the size classification described by 
+Eurostat (n.d.-b) [\ref{ref:eurostat-trade}].
 
 
 \section{Dataset}
+
+The analysis uses 2023 data from the ISTAT register of active enterprises [\ref{ref:istat}] 
+and Eurostat regional GDP statistics [\ref{ref:gdp}]. For each territory, the outcome is 
+the number of active retail enterprises (ATECO 2007 division 47) with 0--9 persons employed, 
+divided by the total number of active enterprises in that sector. GDP per capita is measured 
+in euros per inhabitant at current prices. The enterprise data are assigned by the location 
+of the enterprise, not necessarily the locations of all its shops.
+
+The working dataset includes 21 territorial units: 19 regions and the autonomous 
+provinces of Bolzano/Bozen and Trento separately. ISTAT and Eurostat use different 
+territory codes for some unitsб these codes are matched in the data preparation script.
 
 \section{Method}
 
@@ -145,15 +152,11 @@ For this study, small enterprises are provisionally defined as enterprises with 
 \section{Bibliography}
 
 \begin{enumerate}
-\item\label{ref:sbs} Eurostat (n.d.-a) \textit{Enterprise statistics by size class and NACE Rev. 2 activity (from 2021 onwards)} [Dataset]. Available at: \url{https://doi.org/10.2908/SBS_SC_OVW} (Accessed: 5 December 2026).
+\item\label{ref:gdp} Eurostat (n.d.-a) \textit{Gross domestic product (GDP) at current market prices by NUTS 2 region} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10R_2GDP} (Accessed: 5 December 2026).
 
-\item\label{ref:gdp} Eurostat (n.d.-b) \textit{Gross domestic product (GDP) and main components per capita -- annual data} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10_PC} (Accessed: 5 December 2026).
+\item\label{ref:eurostat-trade} Eurostat (n.d.-b) `Businesses in distributive trade sector'. \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).
 
-\item\label{ref:sbs-metadata} Eurostat (n.d.-c) \textit{Structural business statistics (sbs): Reference metadata}. Available at: \url{https://ec.europa.eu/eurostat/cache/metadata/en/sbs_esms.htm} (Accessed: 5 December 2026).
-
-\item\label{ref:gdp-metadata} Eurostat (n.d.-d) \textit{National accounts and GDP: Reference metadata}. Available at: \url{https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_gdp_esms.htm} (Accessed: 5 December 2026).
-
-\item\label{ref:eurostat-trade} Eurostat (n.d.-e) `Businesses in distributive trade sector'. \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).
+\item\label{ref:istat} ISTAT (n.d.) \textit{Enterprises and persons employed: Size class and economic activity by territory} [Dataset]. Available at: \url{https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/183_277_DF_DICA_ASIAUE1P_5/1.0} (Accessed: 5 December 2026).
 
 \item\label{ref:oecd} OECD (2026) \textit{Local Retail, Global Trends: How Digital, Green and Skills Shifts in the EU are Reshaping SMEs in Towns and Cities}. Paris: OECD Publishing. Available at: \url{https://doi.org/10.1787/55e2edec-en} (Accessed: 5 December 2026).
 

@@ -12,3 +12,7 @@ This file records the user's prompts in English for the report's AI Disclosure s
 
 4. "Let's continue with the research. Which datasets did you suggest? Give me Google links so that I can download the data and see the works in which they have been cited. This will help me study the background literature and meet that project requirement. Add this prompt to the prompt file."
 
+5. "Let's focus more on italy and italian regions distribution by local gdp or how it is called. We 
+already now some about italy and the whole eu and the percentage of data across different countries, 
+but maybe it is better to focus more on italian datasets if there are some. Investigate if there are 
+any official datasets about trade sector during the last 6 years."
