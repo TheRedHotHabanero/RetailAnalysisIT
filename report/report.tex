@@ -131,6 +131,30 @@ For this study, enterprises with fewer than 10 persons employed are referred to 
 micro-enterprises, following the size classification described by 
 Eurostat (n.d.-b) [\ref{ref:eurostat-trade}].
 
+\noindent\textbf{Outcome variable:}
+The percentage of active retail enterprises with 0--9 persons employed
+in each territory in 2023.
+
+\noindent\textbf{Main explanatory variable:}
+Regional GDP per capita in current euros in 2023.
+
+The enterprise counts used to calculate the percentage
+and the territorial codes are also retained in the dataset, but are not proposed as
+additional explanatory variables in the initial analysis.
+
+The initial hypothesis is that GDP per capita and the percentage of
+micro-enterprises are associated across the territories. The null hypothesis is that
+there is no linear association between these variables. No direction is specified in
+advance: the literature discussed above does not by itself establish whether the share
+should be higher or lower in territories with higher GDP per capita. And as an international 
+student that just started to understand what is happening in Italy, I do not have any prior 
+knowledge about it, so I will not make any assumptions about the direction of the association.
+
+To examine this hypothesis, I will first compare the variables using descriptive
+statistics and a scatter plot, and then assess their association using a simple linear
+model, provided that inspection of the data supports its use. The analysis will consider
+uncertainty and potentially influential observations.
+
 
 \section{Dataset}
 
@@ -155,6 +179,21 @@ supplied by the sources.
 \section{Method}
 
 \section{Results and Findings}
+
+\subsection{Limitations}
+
+This analysis compares 21 territories in a single year, so it cannot show changes over
+time and individual territories may have a strong influence on the results. Other factors,
+such as retail regulation and urbanisation, may be related to both GDP per capita and
+the share of micro-enterprises, but are not measured in the current dataset. The findings
+will therefore describe an association between territories, not a causal effect or a
+relationship established for individual enterprises.
+
+Enterprise counts refer to the location of the enterprise, which is not necessarily the
+location of each shop. Having fewer than 10 persons employed does not establish that an
+enterprise is independently owned. GDP per capita is measured in current euros and is not
+adjusted for regional price differences. Finally, Trento and Bolzano/Bozen are represented
+separately rather than as the combined Trentino-Alto Adige region.
 
 \section{Bibliography}
 
