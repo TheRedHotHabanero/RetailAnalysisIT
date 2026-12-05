@@ -51,7 +51,7 @@ After installing the dependencies, run:
 
 The script prints summary statistics and territories with the lowest and highest values. Each territory has equal weight; standard deviation uses the sample formula. It saves a scatter plot to `report/assets/gdp_and_retail_scatter.png` without a regression line. Running it again overwrites that plot.
 
-For the exploratory linear regression, its conventional confidence interval and a sensitivity check excluding Bolzano/Bozen, run `.venv/bin/python scripts/regression_analysis.py`. This also saves a plot with pointwise 95% confidence intervals for the fitted mean to `report/assets/gdp_retail_regression_ci.png`. The descriptive script saves a separate scatter plot with the fitted line.
+For the exploratory linear regression, its conventional confidence interval and a sensitivity check excluding Bolzano/Bozen, run `.venv/bin/python scripts/regression_analysis.py`. This also saves a plot with pointwise 95% confidence intervals for the fitted mean to `report/assets/gdp_retail_regression_ci.png` and a residual plot to `report/assets/regression_residuals.png`. The descriptive script saves a separate scatter plot with the fitted line.
 
 ## Build the report
 

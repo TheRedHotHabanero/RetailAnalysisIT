@@ -334,6 +334,29 @@ The estimated residual variance is 0.659 squared percentage points. It measures
 the dispersion of observed shares around the fitted line, with a degrees-of-freedom
 adjustment for the two estimated coefficients.
 
+\medskip\noindent\textbf{Residual plot.}
+Figure~\ref{fig:residuals} shows each residual against GDP per capita. A positive
+residual means that the observed share is above the fitted line, while a negative
+residual means that it is below. Residual variance summarises their overall spread
+in one number, but the plot also shows where deviations occur. For example, a
+curved pattern could suggest that a straight line does not adequately describe the
+association, and a changing vertical spread could suggest non-constant variance.
+
+In this plot several observations at lower GDP values have negative residuals,
+while several in the middle and upper range have positive residuals. The observation
+at the highest GDP value has a large negative residual. This arrangement raises a
+question about the adequacy of the straight line, but the small number of observations
+and the isolated high-GDP point make the shape difficult to assess. The plot does not
+establish that model assumptions hold or fail, and it cannot by itself verify
+independence or normality of errors.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{report/assets/regression_residuals.png}
+\caption{Residuals from the full OLS model against GDP per capita, 2023}
+\label{fig:residuals}
+\end{figure}
+
 \medskip\noindent\textbf{Standard error and confidence interval.}
 The conventional standard error and 95\% confidence interval for the slope are
 \[
@@ -391,16 +414,56 @@ estimated magnitude becomes smaller. The main analysis retains Bolzano/Bozen.
 Its exclusion is only a comparison, not a correction for an identified error.
 
 \medskip\noindent\textbf{Interpretation and assumptions.}
-The confidence intervals and $p$-values use conventional OLS assumptions, including
-independent, normally distributed errors with constant variance for exact small-sample
-inference. The 21 territories are not a random sample, may be spatially related, and
-the bounded shares are close to 100\%. These assumptions are not established here.
-Consequently, the inferential quantities are exploratory and should be interpreted
-with caution, not as evidence of a causal effect. Calculations are reproduced by
-\texttt{scripts/regression\_analysis.py}.
+The model assumes that the mean share follows a straight line as GDP per capita
+changes over the observed range. The conventional confidence intervals and $p$-value
+also rely on independent errors with constant variance and, for exact inference in
+this small sample, normally distributed errors. Normality is not needed simply to
+calculate the OLS line. These assumptions have not been established by the current
+analysis. The shares are bounded and close to 100\%, and neighbouring territories
+may have related errors, which could affect the usual uncertainty estimates.
+
+The dataset covers the 21 selected Italian territorial units rather than a random
+sample of territories. The line and $R^2$ describe these observed units in 2023.
+The interval and $p$-value describe uncertainty only under a hypothetical statistical
+model for the data, not sampling uncertainty from randomly selecting these territories.
+The wider population or process to which the model would generalise has not been
+specified. Therefore, these inferential quantities are exploratory and should be
+interpreted with caution, not as evidence of a causal effect. Calculations are
+reproduced by \texttt{scripts/regression\_analysis.py}.
 
 \FloatBarrier
 \section{Results and Findings}
+
+\noindent\textbf{Initial hypothesis and result.}
+The initial hypothesis proposed an association between GDP per capita and the
+share of retail micro-enterprises across territories, without specifying its
+direction. The null hypothesis stated that there was no linear association. In the
+2023 data, the estimated association is negative: territories with higher GDP per
+capita tend to have lower shares of retail enterprises with 0--9 persons employed.
+The full model estimates a difference of $-0.846$ percentage points in the share
+for a 10,000-euro difference in GDP per capita. Its 95\% confidence interval is
+$[-1.208,-0.484]$, and the conventional two-sided $p$-value is approximately
+0.00010. Under the assumptions of the model, this provides evidence against the
+null hypothesis of zero linear association. It does not prove that the relationship
+could not arise by chance or that higher GDP causes the lower share.
+
+\medskip\noindent\textbf{Main interpretation.}
+The negative trend is an observed pattern across these territories in 2023.
+Nevertheless, there is substantial dispersion around the fitted line. The residual
+plot shows some negative residuals at lower GDP values and several positive ones
+in the middle and upper range, while the highest-GDP observation has a large
+negative residual. This raises a question about how well a straight line represents
+the association. With only 21 observations, it is difficult to assess the shape
+reliably or fit a more complex relationship with confidence. The scatter of residuals
+alone does not establish that the linear model is invalid.
+
+The result is also sensitive to Bolzano/Bozen. When it is excluded as a comparison,
+the estimated slope remains negative but changes to $-0.504$ percentage points
+per 10,000 euros. The main estimate retains all territories. The conventional
+interval and $p$-value rely on model assumptions that have not been established,
+and the territories were not randomly sampled. The finding is therefore best
+understood as an exploratory association, not proof that chance or other
+explanations can be ruled out.
 
 \subsection{Limitations}
 

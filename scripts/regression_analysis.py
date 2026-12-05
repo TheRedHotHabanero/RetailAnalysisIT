@@ -7,6 +7,7 @@ from scipy import stats
 from descriptive_statistics import DATA_PATH, GDP, ROOT, SHARE, TERRITORY, load_data
 
 CONFIDENCE_FIGURE_PATH = ROOT / "report/assets/gdp_retail_regression_ci.png"
+RESIDUAL_FIGURE_PATH = ROOT / "report/assets/regression_residuals.png"
 
 
 def confidence_plot(data, output_path):
@@ -41,6 +42,26 @@ def confidence_plot(data, output_path):
     plt.close(figure)
 
 
+def residual_plot(data, output_path):
+    """Plot observed minus fitted share against GDP for the full OLS model."""
+    x = data[GDP].to_numpy()
+    y = data[SHARE].to_numpy()
+    fit = stats.linregress(x, y)
+    residuals = y - (fit.intercept + fit.slope * x)
+    figure, axis = plt.subplots(figsize=(8, 5))
+    axis.scatter(x, residuals, alpha=0.8)
+    axis.axhline(0, color="darkred", linestyle="--", label="Zero residual")
+    axis.set_xlabel("GDP per capita (current euros per inhabitant)")
+    axis.set_ylabel("Residual (percentage points)")
+    axis.set_title("OLS residuals by GDP per capita, 2023")
+    axis.grid(True, alpha=0.3)
+    axis.legend()
+    figure.tight_layout()
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    figure.savefig(output_path, dpi=300)
+    plt.close(figure)
+
+
 def summarize(data, label):
     x = data[GDP] / 10000  # Express the slope per 10,000 euros.
     y = data[SHARE]
@@ -67,6 +88,8 @@ def main():
     summarize(without_bolzano, "Sensitivity check excluding Bolzano/Bozen")
     confidence_plot(data, CONFIDENCE_FIGURE_PATH)
     print(f"\nConfidence-band plot saved to: {CONFIDENCE_FIGURE_PATH}")
+    residual_plot(data, RESIDUAL_FIGURE_PATH)
+    print(f"Residual plot saved to: {RESIDUAL_FIGURE_PATH}")
 
 
 if __name__ == "__main__":
