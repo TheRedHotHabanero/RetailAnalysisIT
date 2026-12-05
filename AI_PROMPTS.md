@@ -35,3 +35,5 @@ straight to report in "methods" section. also add this prompt to md file."
 11. "Look at what I wrote about the descriptive part and suggest a plan for analysis. I want to use Matplotlib and other basic libraries, and NumPy or pandas if needed."
 
 12. "Prepare a starter script for descriptive statistics. I will implement the functions myself, provide the structure for me to fill in. Also add the last few prompts to the Markdown file."
+
+13. "Let's add the results of running the script to the Method section of the report."

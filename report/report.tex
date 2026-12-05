@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{graphicx}
+\usepackage{placeins}
 \usepackage{xcolor}
 \usepackage{hyperref}
 \definecolor{unimiblue}{RGB}{0,51,102}
@@ -163,6 +164,21 @@ The working dataset includes 21 territorial units: 19 regions and the autonomous
 provinces of Bolzano/Bozen and Trento separately. ISTAT and Eurostat use different 
 territory codes for some unitsб these codes are matched in the data preparation script.
 
+Figure~\ref{fig:italy-map} shows the locations of the 21 territorial units used in
+this study (Pizzuti et al., 2020) [\ref{ref:italy-map}]. It is included for geographic
+context; its colours come from the original COVID-19 study and do not represent GDP
+or retail enterprises.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[height=0.48\textheight,keepaspectratio]{report/assets/italian_territories_pizzuti_2020.jpg}
+\caption{Italian territories. Source: Pizzuti et al. (2020), Figure 1
+[\ref{ref:italy-map}]; reproduced without changes under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Colours indicate
+COVID-19 infection levels in the original study, not this project's data.}
+\label{fig:italy-map}
+\end{figure}
+
 The Python script \texttt{scripts/prepare\_regional\_data.py} selects the 2023 observations
 from the saved ISTAT data and matches them with the Eurostat GDP data using the territorial
 codes. It calculates the percentage of retail enterprises with 0--9 persons employed.
@@ -192,15 +208,198 @@ the accuracy of the source data or the territorial code correspondence.
 
 \subsection{Descriptive statistics and scatter plot}
 
-Now, when we are sure that the data is valid, we can start to analyze it. 
-The first step is to calculate descriptive statistics for the two variables 
-of interest: the percentage of retail enterprises with 0-9 persons employed 
-and GDP per capita. This will provide an overview of the distribution 
-of these variables across the 21 territories.
+After these checks, I used \texttt{scripts/descriptive\_statistics.py} to calculate
+descriptive statistics for GDP per capita and the percentage of retail enterprises
+with 0--9 persons employed. Each of the 21 territories has equal weight; the standard
+deviation uses the sample formula, with $n-1$ in the denominator. The results are
+shown in Table~\ref{tab:descriptive}. GDP is expressed in current euros per inhabitant,
+and the enterprise share is expressed as a percentage.
 
+For territory $i$, the enterprise share is calculated from the ISTAT counts as
+\[
+  y_i = 100 \times \frac{a_i}{t_i},
+\]
+where $a_i$ is the number of active retail enterprises with 0--9 persons employed
+and $t_i$ is the total number of active retail enterprises. GDP per capita is taken
+directly from Eurostat rather than calculated from GDP and population in this project.
 
+For either variable, let $x_i$ be its value in territory $i$, and let $n=21$ be the
+number of non-missing observations. The arithmetic mean and sample standard deviation,
+calculated by the pandas functions \texttt{mean} and \texttt{std}, are
+\[
+  \bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i,
+  \qquad
+  s = \sqrt{\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}}.
+\]
+To calculate the median, the values are sorted from lowest to highest, denoted
+$x_{(1)},\ldots,x_{(n)}$. Since $n=21$ is odd, the median is
+$x_{((n+1)/2)}=x_{(11)}$. The minimum and maximum are respectively $x_{(1)}$
+and $x_{(n)}$; the count is the number of non-missing values. These calculations
+are performed by pandas' \texttt{median}, \texttt{min}, \texttt{max} and
+\texttt{count} functions. The scatter plot uses the observed pairs of values and
+does not involve a fitted model.
 
+\begin{table}[htbp]
+\centering
+\caption{Descriptive statistics for Italian territories, 2023}
+\label{tab:descriptive}
+\begin{tabular}{lrr}
+\hline
+Statistic & GDP per capita (euros) & Enterprise share (\%) \\
+\hline
+Count & 21 & 21 \\
+Mean & 35,776.19 & 96.57 \\
+Median & 37,400.00 & 96.88 \\
+Standard deviation & 10,485.08 & 1.19 \\
+Minimum & 21,200.00 & 92.49 \\
+Maximum & 61,500.00 & 97.94 \\
+\hline
+\end{tabular}
+\end{table}
 
+Calabria had the lowest GDP per capita (21,200 euros). The highest value was
+61,500 euros in Bolzano/Bozen, which also had the lowest share of retail
+enterprises with 0--9 persons employed (92.49\%); Molise had the highest
+(97.94\%). Values are rounded to two decimal places where appropriate.
+
+First, Figures~\ref{fig:gdp-territory} and \ref{fig:share-territory} show each
+variable across the individual territories. They make it easier to
+compare territorial values and identify the lowest and highest observations. The
+territories appear in the same order in both figures. The GDP chart starts at zero;
+the enterprise-share chart uses a truncated 90--100\% scale to make the small
+differences visible. Its bar heights therefore exaggerate the differences relative
+to a zero baseline.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{report/assets/gdp_by_territory.png}
+\caption{GDP per capita by territory, 2023}
+\label{fig:gdp-territory}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{report/assets/retail_share_by_territory.png}
+\caption{Share of retail enterprises with 0--9 persons employed by territory, 2023}
+\label{fig:share-territory}
+\end{figure}
+
+After examining each variable separately, Figure~\ref{fig:scatter} brings them
+together by plotting GDP per capita against the enterprise share, with one point
+per territory. It is an exploratory visualisation and does not include a fitted
+regression line. At a glance, the points suggest a negative trend, but the dispersion of a 
+data is significant.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{report/assets/gdp_and_retail_scatter.png}
+\caption{GDP per capita and the share of retail enterprises with 0--9 persons employed, 2023}
+\label{fig:scatter}
+\end{figure}
+
+\FloatBarrier
+\subsection{Exploratory linear regression}
+
+\noindent\textbf{Model and estimated equation.}
+I used ordinary least squares (OLS) to describe the linear association between
+the two variables, giving each territory equal weight. Figure~\ref{fig:regression}
+adds the fitted line to the scatter plot. Let $x_i$ be GDP per capita in units of
+10,000 current euros and $y_i$ the enterprise share in percentage points. The
+fitted equation for all 21 territories is
+\[
+  \hat{y}_i = 99.596 - 0.846 x_i.
+\]
+The estimated slope means that a 10,000-euro higher GDP per capita is associated
+with a 0.846 percentage-point lower share, on average, in this linear model. The
+intercept describes the fitted value at zero GDP and is not substantively interpreted:
+zero is outside the observed range. The line is drawn only within that range.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{report/assets/gdp_and_retail_regression.png}
+\caption{GDP per capita and enterprise share with an OLS regression line, 2023}
+\label{fig:regression}
+\end{figure}
+
+\noindent\textbf{Estimation and residual variance.}
+The fitted coefficients minimise the sum of squared residuals, where
+$e_i=y_i-\hat{y}_i$. Their formulas and the estimated residual variance are
+\[
+ \hat\beta_1=\frac{\sum_i(x_i-\bar{x})(y_i-\bar{y})}
+ {\sum_i(x_i-\bar{x})^2},\quad
+ \hat\beta_0=\bar{y}-\hat\beta_1\bar{x},\quad
+ s_e^2=\frac{\sum_i e_i^2}{n-2}.
+\]
+The estimated residual variance is 0.659 squared percentage points. It measures
+the dispersion of observed shares around the fitted line, with a degrees-of-freedom
+adjustment for the two estimated coefficients.
+
+\medskip\noindent\textbf{Standard error and confidence interval.}
+The conventional standard error and 95\% confidence interval for the slope are
+\[
+ SE(\hat\beta_1)=\sqrt{\frac{s_e^2}{\sum_i(x_i-\bar{x})^2}},\quad
+ \hat\beta_1\pm t_{0.975,n-2}SE(\hat\beta_1).
+\]
+The standard error is 0.173 and the interval is $[-1.208,-0.484]$ percentage
+points per 10,000 euros. Under the model assumptions, the interval gives a range
+of slope values compatible with the observations at the 95\% confidence level.
+
+Figure~\ref{fig:regression-ci} shows a separate pointwise 95\% confidence band
+for the mean share at each GDP value. It is not a prediction interval for individual
+territories and does not provide simultaneous 95\% coverage of the entire line.
+The band becomes wider away from the mean GDP. Bolzano/Bozen is labelled because
+its influence is examined below. For a GDP value $x_0$, the band is calculated as
+\[
+ \hat y(x_0) \pm t_{0.975,n-2}s_e
+ \sqrt{\frac{1}{n}+\frac{(x_0-\bar x)^2}{\sum_i(x_i-\bar x)^2}}.
+\]
+These intervals rely on the same conventional OLS assumptions discussed below.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{report/assets/gdp_retail_regression_ci.png}
+\caption{OLS regression line with pointwise 95\% confidence intervals for the mean share, 2023}
+\label{fig:regression-ci}
+\end{figure}
+
+\medskip\noindent\textbf{Hypothesis test and $p$-value.}
+For the null hypothesis $H_0\colon\beta_1=0$, the test statistic and two-sided
+$p$-value are
+\[
+ t_{\rm obs}=\frac{\hat\beta_1}{SE(\hat\beta_1)},\qquad
+ p=2P(T_{n-2}\geq |t_{\rm obs}|).
+\]
+Here $T_{n-2}$ follows a $t$ distribution with $n-2$ degrees of freedom.
+The result is $t(19)=-4.89$ and $p\approx 0.00010$. If the null hypothesis and
+the model assumptions were correct, the probability of a result at least as
+extreme as the observed one would be about 0.01\%. This does not give the
+probability that the null hypothesis is true.
+
+\medskip\noindent\textbf{Explained variation.}
+The coefficient of determination is
+\[
+ R^2=1-\frac{\sum_i e_i^2}{\sum_i(y_i-\bar{y})^2}=0.557.
+\]
+The fitted line explains about 56\% of the observed variation in territorial shares,
+not necessarily in other populations or years.
+
+\medskip\noindent\textbf{Sensitivity to Bolzano/Bozen.}
+Bolzano/Bozen is far from the other observations in the scatter plot. As a
+sensitivity check, excluding it gives a slope of $-0.504$ and a 95\% confidence
+interval of $[-0.841,-0.167]$ ($n=20$). The negative slope remains, but its
+estimated magnitude becomes smaller. The main analysis retains Bolzano/Bozen.
+Its exclusion is only a comparison, not a correction for an identified error.
+
+\medskip\noindent\textbf{Interpretation and assumptions.}
+The confidence intervals and $p$-values use conventional OLS assumptions, including
+independent, normally distributed errors with constant variance for exact small-sample
+inference. The 21 territories are not a random sample, may be spatially related, and
+the bounded shares are close to 100\%. These assumptions are not established here.
+Consequently, the inferential quantities are exploratory and should be interpreted
+with caution, not as evidence of a causal effect. Calculations are reproduced by
+\texttt{scripts/regression\_analysis.py}.
+
+\FloatBarrier
 \section{Results and Findings}
 
 \subsection{Limitations}
@@ -221,6 +420,8 @@ separately rather than as the combined Trentino-Alto Adige region.
 \section{Bibliography}
 
 \begin{enumerate}
+\item\label{ref:italy-map} Pizzuti, C., Socievole, A., Prasse, B. and Van Mieghem, P. (2020) `Network-based prediction of COVID-19 epidemic spreading in Italy', \textit{Applied Network Science}, 5, article 91, Figure 1. doi: \href{https://doi.org/10.1007/s41109-020-00333-8}{10.1007/s41109-020-00333-8}. Image available at: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC7670995/figure/Fig1/} (Accessed: 5 December 2026). Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+
 \item\label{ref:gdp} Eurostat (n.d.-a) \textit{Gross domestic product (GDP) at current market prices by NUTS 2 region} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10R_2GDP} (Accessed: 5 December 2026).
 
 \item\label{ref:eurostat-trade} Eurostat (n.d.-b) `Businesses in distributive trade sector'. \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).

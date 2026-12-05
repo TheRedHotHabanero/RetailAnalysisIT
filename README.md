@@ -19,9 +19,19 @@ The analysis uses 2023 observations for 19 regions and the autonomous provinces 
 - `scripts/prepare_regional_data.py` — reproducible data preparation.
 - `eurostat_dataset/Annexes/` — previously downloaded background documentation.
 
-The course instructions and their translation are kept locally and excluded from Git. The statistical analysis has not yet been implemented.
+The course instructions and their translation are kept locally and excluded from Git. The project includes descriptive statistics and an exploratory linear regression.
 
 ## Prepare the data
+
+For the descriptive analysis, create a Python virtual environment and install the dependencies:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+In VS Code, select `.venv/bin/python` using **Python: Select Interpreter**.
 
 ```bash
 python3 scripts/prepare_regional_data.py
@@ -30,6 +40,18 @@ python3 scripts/prepare_regional_data.py
 The script uses the saved source responses and writes `data/processed/italian_retail_regions_2023.csv`. See `data/README.md` for sources, definitions and territorial code matching.
 
 To check the prepared data without modifying it, run `python3 scripts/check_regional_data.py`.
+
+## Descriptive analysis
+
+After installing the dependencies, run:
+
+```bash
+.venv/bin/python scripts/descriptive_statistics.py
+```
+
+The script prints summary statistics and territories with the lowest and highest values. Each territory has equal weight; standard deviation uses the sample formula. It saves a scatter plot to `report/assets/gdp_and_retail_scatter.png` without a regression line. Running it again overwrites that plot.
+
+For the exploratory linear regression, its conventional confidence interval and a sensitivity check excluding Bolzano/Bozen, run `.venv/bin/python scripts/regression_analysis.py`. This also saves a plot with pointwise 95% confidence intervals for the fitted mean to `report/assets/gdp_retail_regression_ci.png`. The descriptive script saves a separate scatter plot with the fitted line.
 
 ## Build the report
 
