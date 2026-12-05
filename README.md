@@ -11,6 +11,7 @@ The definition of small enterprises, data sources, years, and countries are prov
 ## Repository contents
 
 - `report/report.tex` — report source.
+- `report/assets/` — title-page image.
 - `report/build.sh` — report build script.
 - `report.pdf` — compiled report.
 - `AI_PROMPTS.md` — selected AI prompts translated into English.
@@ -27,3 +28,7 @@ bash report/build.sh
 ```
 
 The final PDF is written to `report.pdf`; intermediate files remain in the ignored `report/build/` directory. In VS Code, LaTeX Workshop can run the configured build recipe.
+
+## Title-page attribution
+
+The university wordmark is cropped from Giorgio Marchetti's [La Statale presentation template](https://www.overleaf.com/latex/templates/la-statale-universita-degli-studi-di-milano-unimi-presentation/ykkwvfdbqydr), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It has been adapted for this report's title page. University names and logos may also be subject to separate trademark or branding rules.

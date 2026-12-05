@@ -1,18 +1,28 @@
-\documentclass[12pt,a4paper]{article}
+\documentclass[14pt,a4paper]{extarticle}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
 \usepackage{hyperref}
+\definecolor{unimiblue}{RGB}{0,51,102}
 
 \begin{document}
 
 \begin{titlepage}
     \centering
-    {\Large University of Milan\par}
-    \vspace{0.4cm}
+    \noindent\colorbox{unimiblue}{%
+        \begin{minipage}{0.96\textwidth}
+            \centering
+            \vspace{0.4cm}
+            \includegraphics[width=0.67\textwidth]{report/assets/unimi-wordmark.png}\par
+            \vspace{0.4cm}
+        \end{minipage}%
+    }\par
+    \vspace{0.9cm}
     {\large Department of Social and Political Sciences\par}
-    \vspace{2.5cm}
+    \vspace{1.6cm}
     {\Large Programming for Social Data Science\par}
     \vspace{1.5cm}
     {\LARGE\bfseries Project Report\par}
@@ -31,42 +41,100 @@
 
 \section{Introduction and Background Literature}
 
-This topic for research directly comes from my personal experience as an international student 
-that just moved to Italy (less than 3 months ago). When I first opened requirements for this project, 
-I thought that it is time to learn something about politisc or social aspects around Europe, because 
-I saw some datasets representing it during our lectures among different subjects. But after a few days I 
-understood that politics and social aspects will be hard for me to interpret, and I decided to remember 
+\subsection{Introduction}
+This topic for research directly comes from author`s personal experience as an international student 
+that just moved to Italy (less than 3 months ago). When I opened requirements for this project, 
+the first thought that it is time to learn something about politisc or social aspects around Europe, because 
+there were seen some datasets representing it during CSPS lectures among different subjects. But after a few days 
+it became clear that politics and social aspects will be hard for me to interpret as a non-social scientist,
+and I decided to remember 
 what questions do I have about Italy that I would like to answer. 
 
-The first question that came to my mind was about small enterprises in Italy, since I see a lot of them
- right around me, while in my country of origin (Russia) I see mostly big enterprises and corporations. 
- Initially, I thought that it is because in Russia people mostly buy something online or in 
- big shopping malls, while in Italy people prefer to buy something in small shops. 
- But after a few days of living in Italy I realized that it maybe it is not true, so the question stays 
+The first question that came to my mind was about small enterprises in Italy, since there are a lot of them
+ right around me, while in my country of origin mostly big enterprises and corporations are represented. 
+ Initially, I got an idea that it is because in my place of birth people mostly buy something online or in 
+ big shopping malls, while in Italy people prefer to purchase something in small shops that are 
+ bot grouped together in one place. 
+ But after a few weeks of living in Italy the question stays 
  open for me. So, I decided to check what is really happening here in Italy, at least regarding open 
- official datasets and sources.
+ official datasets and sources. Of course, it is hard to analyze the situation without some knowledge 
+ in urbanism, but I will try to find some patterns in open data and common variables when it 
+ comes to analyzing economic aspects.
 
-I also think that this topic is important for the EU, because it seems to me that small enterprises are a big part 
-of the economy in Europe, and it is important to understand how they are distributed 
-across different countries. And, of course, the recent news about protests in France and Italy made me 
-think more about it - it is harder for a small or medium business to survive after protests, 
-because they could be damaged or even closed. So, it is important to understand how small 
-enterprises are distributed across different countries, and how they are affected by different factors.
+I am convinced that this topic is important for the EU, because small enterprises are a big part
+of the European economy. According to Eurostat (n.d.-e) [\ref{ref:eurostat-trade}], in 2023,
+93.7\% of enterprises in the EU's distributive trade sector had fewer than 10 persons employed.
+This figure refers to the number of enterprises in a sector that includes wholesale and retail trade
+and the repair of motor vehicles and motorcycles, not to the whole economy or to economic output.
+It is therefore important to understand how small enterprises are distributed across different countries.
+And, of course, the recent news about protests 
+in France and Italy made me think more about it. I think that it is harder for a small or micro enterprises to survive after protests, 
+they could be damaged or even closed.
 
-I will not hide that AI agent helped me to formulate a good sounding research question based on my 
-personal experience and interests and also to understand if there are some open and big enough 
+I will not hide that AI agent helped me to formulate a good sounding research question based on 
+personal experience mentioned above and interests and also to understand if there are some open and big enough 
 datasets that could be used for this research. 
+
+\subsection{Background Literature}
+
+As was already mentioned in the introduction, I am not a social scientist, so I do not have a lot of experience 
+in finding the right literature for this research. So that I decided to start from finding the datasets  
+that can be used to check my question, and only after to study some literature that could 
+be useful for my research.
+
+I chekced for only official datasets from Eurostat, because I think that they are the most reliable 
+sources of data. I will tell more about it in the relevant section of this report. 
+Eurostat review about trade was read first to understand some statistical definitions. But it came 
+out that it is also useful to find additional literature, researches and overviews.
+
+The Eurostat review describes the structure of distributive trade in the EU by country 
+and enterprise size. It reports that, in 2023, enterprises with fewer than 10 persons 
+employed represented 93.7\% of enterprises in this sector, while enterprises with 250 
+or more persons employed accounted for 9.8 million jobs and 600 billion euros in value 
+added (Eurostat, n.d.-e) [\ref{ref:eurostat-trade}]. These figures show that the share of 
+enterprises and their contribution to employment or value added are different measures. 
+The review covers wholesale and retail trade and motor vehicle trade and repair, 
+rather than retail trade alone.
+
+Other research has examined the role of regulation in Italian retail trade. 
+Schivardi and Viviano (2011) [\ref{ref:schivardi}] studied whether restrictions on the entry 
+of large stores were associated with the performance of existing retailers after the 1998 
+reform. They found that stricter entry barriers were associated with higher profit 
+margins and lower productivity among existing firms. Similarly, Viviano (2008) [\ref{ref:viviano}] 
+compared Italian regions with different entry regulations and found that stronger barriers 
+were associated with lower employment growth in retail trade, increased competition from 
+large stores did not necessarily reduce employment in small business units.
+
+More recently, Rizzica, Roma and Rovigatti (2020) [\ref{ref:rizzica}] studied the deregulation of 
+shop opening hours in Italy. They estimated that allowing fully flexible opening hours increased 
+retail employment by about 3\% and the number of shops by about 2\% in affected municipalities, 
+with employment effects concentrated in larger outlets. Their study was published later but 
+examines a reform introduced in the late 1990s. At the European level, the 
+OECD (2026) [\ref{ref:oecd}] examined the digital and environmental transitions facing small 
+retailers and reports that approximately 95\% of EU retail firms were micro-enterprises in 2023.
+
+These studies address regulatory differences within Italy, whereas this project iss going to examine a 
+cross-country association between GDP per capita and the share of retail enterprises 
+with fewer than 10 persons employed (this number was also taken from Eurostat review, where they 
+define what is considered a micro-enterprise). The Eurostat review provides descriptive context, 
+but does not estimate this specific association. This comparison does not establish 
+that the research question is new: related work may exist somewhere, but was not found by me.
 
 
 \section{Research Statement}
 
-This project examines the prevalence of small enterprises in retail trade across European countries, with particular attention to Italy. The proposed research question is:
+This project examines the prevalence of small enterprises in retail trade across European 
+countries, with particular attention to Italy. The proposed research question is:
 
 \begin{quote}
-How is GDP per capita associated with the share of small enterprises in retail trade across European countries, and how does Italy compare with the pattern observed across those countries?
+How is GDP per capita associated with the share of small enterprises in retail trade 
+across European countries, and how does Italy compare with the pattern 
+observed across those countries?
 \end{quote}
 
-For this study, small enterprises are provisionally defined as enterprises with fewer than 10 persons employed. The final selection of countries, years, and variables will depend on the availability and comparability of the data. The analysis will examine associations rather than establish causal effects.
+For this study, small enterprises are provisionally defined as enterprises with fewer than 
+10 persons employed as it was mentioned in the Eurostat review (Eurostat, n.d.-e) [\ref{ref:eurostat-trade}].
+
 
 \section{Dataset}
 
@@ -75,6 +143,26 @@ For this study, small enterprises are provisionally defined as enterprises with 
 \section{Results and Findings}
 
 \section{Bibliography}
+
+\begin{enumerate}
+\item\label{ref:sbs} Eurostat (n.d.-a) \textit{Enterprise statistics by size class and NACE Rev. 2 activity (from 2021 onwards)} [Dataset]. Available at: \url{https://doi.org/10.2908/SBS_SC_OVW} (Accessed: 5 December 2026).
+
+\item\label{ref:gdp} Eurostat (n.d.-b) \textit{Gross domestic product (GDP) and main components per capita -- annual data} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10_PC} (Accessed: 5 December 2026).
+
+\item\label{ref:sbs-metadata} Eurostat (n.d.-c) \textit{Structural business statistics (sbs): Reference metadata}. Available at: \url{https://ec.europa.eu/eurostat/cache/metadata/en/sbs_esms.htm} (Accessed: 5 December 2026).
+
+\item\label{ref:gdp-metadata} Eurostat (n.d.-d) \textit{National accounts and GDP: Reference metadata}. Available at: \url{https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_gdp_esms.htm} (Accessed: 5 December 2026).
+
+\item\label{ref:eurostat-trade} Eurostat (n.d.-e) `Businesses in distributive trade sector'. \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).
+
+\item\label{ref:oecd} OECD (2026) \textit{Local Retail, Global Trends: How Digital, Green and Skills Shifts in the EU are Reshaping SMEs in Towns and Cities}. Paris: OECD Publishing. Available at: \url{https://doi.org/10.1787/55e2edec-en} (Accessed: 5 December 2026).
+
+\item\label{ref:rizzica} Rizzica, L., Roma, G. and Rovigatti, G. (2020) \textit{The effects of shop opening hours deregulation: Evidence from Italy}. Bank of Italy, Working Paper No. 1281. Available at: \url{https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1281/en_tema_1281.pdf} (Accessed: 5 December 2026).
+
+\item\label{ref:schivardi} Schivardi, F. and Viviano, E. (2011) `Entry barriers in retail trade', \textit{The Economic Journal}, 121(551), pp. 145--170. doi: \href{https://doi.org/10.1111/j.1468-0297.2009.02348.x}{10.1111/j.1468-0297.2009.02348.x}.
+
+\item\label{ref:viviano} Viviano, E. (2008) `Entry regulations and labour market outcomes: Evidence from the Italian retail trade sector', \textit{Labour Economics}, 15(6), pp. 1200--1222. Available at: \url{https://ideas.repec.org/a/eee/labeco/v15y2008i6p1200-1222.html} (Accessed: 5 December 2026).
+\end{enumerate}
 
 \section{AI Disclosure}
 
