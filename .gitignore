@@ -12,6 +12,7 @@ report/build/
 *.bcf
 *.run.xml
 *.xdv
+*.vscode
 
 # Course materials are kept locally, not redistributed.
 ProgrammingProjectRubric.pdf
@@ -23,3 +24,6 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 .env
+
+# Local editor settings.
+.vscode/
