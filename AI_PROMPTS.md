@@ -16,3 +16,10 @@ This file records the user's prompts in English for the report's AI Disclosure s
 already now some about italy and the whole eu and the percentage of data across different countries, 
 but maybe it is better to focus more on italian datasets if there are some. Investigate if there are 
 any official datasets about trade sector during the last 6 years."
+
+
+6. "Convert the Eurostat dataset in the raw data from JSON into a more human-readable format."
+
+7. "Do the same for data/raw/istat_asia_retail.xml so that I can easily view the data directly in VS Code."
+
+8. "Let's add a brief description to the Dataset section of the report explaining what was done with the two source datasets and what the resulting dataset contains. Add this prompt to AI_PROMPTS.md too."

@@ -1,0 +1,472 @@
+geo_code,territory,year,unit,gdp_per_capita,status
+EU27_2020,European Union - 27 countries (from 2020),2023,EUR_HAB,38400,
+BE,Belgium,2023,EUR_HAB,51100,
+BE1,Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest,2023,EUR_HAB,82300,
+BE10,Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest,2023,EUR_HAB,82300,
+BE2,Vlaams Gewest,2023,EUR_HAB,52600,
+BE21,Prov. Antwerpen,2023,EUR_HAB,60400,
+BE22,Prov. Limburg (BE),2023,EUR_HAB,41300,
+BE23,Prov. Oost-Vlaanderen,2023,EUR_HAB,48200,
+BE24,Prov. Vlaams-Brabant,2023,EUR_HAB,55700,
+BE25,Prov. West-Vlaanderen,2023,EUR_HAB,51300,
+BE3,Région wallonne,2023,EUR_HAB,37800,
+BE31,Prov. Brabant wallon,2023,EUR_HAB,68200,
+BE32,Prov. Hainaut,2023,EUR_HAB,31300,
+BE33,Prov. Liège,2023,EUR_HAB,37500,
+BE34,Prov. Luxembourg (BE),2023,EUR_HAB,31700,
+BE35,Prov. Namur,2023,EUR_HAB,34800,
+BEZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+BEZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+BG,Bulgaria,2023,EUR_HAB,14700,
+BG3,Severna i Yugoiztochna Bulgaria,2023,EUR_HAB,11100,
+BG31,Severozapaden,2023,EUR_HAB,9800,
+BG32,Severen tsentralen,2023,EUR_HAB,10100,
+BG33,Severoiztochen,2023,EUR_HAB,11500,
+BG34,Yugoiztochen,2023,EUR_HAB,12500,
+BG4,Yugozapadna i Yuzhna tsentralna Bulgaria,2023,EUR_HAB,18000,
+BG41,Yugozapaden,2023,EUR_HAB,23500,
+BG42,Yuzhen tsentralen,2023,EUR_HAB,9500,
+CZ,Czechia,2023,EUR_HAB,29300,
+CZ0,Česko,2023,EUR_HAB,29300,
+CZ01,Praha,2023,EUR_HAB,63500,
+CZ02,Střední Čechy,2023,EUR_HAB,26400,
+CZ03,Jihozápad,2023,EUR_HAB,24600,
+CZ04,Severozápad,2023,EUR_HAB,20000,
+CZ05,Severovýchod,2023,EUR_HAB,23800,
+CZ06,Jihovýchod,2023,EUR_HAB,27500,
+CZ07,Střední Morava,2023,EUR_HAB,23700,
+CZ08,Moravskoslezsko,2023,EUR_HAB,22600,
+DK,Denmark,2023,EUR_HAB,62900,
+DK0,Danmark,2023,EUR_HAB,62400,
+DK01,Hovedstaden,2023,EUR_HAB,85000,
+DK02,Sjælland,2023,EUR_HAB,44600,
+DK03,Syddanmark,2023,EUR_HAB,54500,
+DK04,Midtjylland,2023,EUR_HAB,54600,
+DK05,Nordjylland,2023,EUR_HAB,50000,
+DKZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+DKZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+DE,Germany,2023,EUR_HAB,50700,p
+DE1,Baden-Württemberg,2023,EUR_HAB,57200,p
+DE11,Stuttgart,2023,EUR_HAB,67300,p
+DE12,Karlsruhe,2023,EUR_HAB,54100,p
+DE13,Freiburg,2023,EUR_HAB,45900,p
+DE14,Tübingen,2023,EUR_HAB,53500,p
+DE2,Bayern,2023,EUR_HAB,59600,p
+DE21,Oberbayern,2023,EUR_HAB,74700,p
+DE22,Niederbayern,2023,EUR_HAB,49900,p
+DE23,Oberpfalz,2023,EUR_HAB,54200,p
+DE24,Oberfranken,2023,EUR_HAB,47900,p
+DE25,Mittelfranken,2023,EUR_HAB,55500,p
+DE26,Unterfranken,2023,EUR_HAB,50800,p
+DE27,Schwaben,2023,EUR_HAB,48100,p
+DE3,Berlin,2023,EUR_HAB,54700,p
+DE30,Berlin,2023,EUR_HAB,54700,p
+DE4,Brandenburg,2023,EUR_HAB,37500,p
+DE40,Brandenburg,2023,EUR_HAB,37500,p
+DE5,Bremen,2023,EUR_HAB,58000,p
+DE50,Bremen,2023,EUR_HAB,58000,p
+DE6,Hamburg,2023,EUR_HAB,84200,p
+DE60,Hamburg,2023,EUR_HAB,84200,p
+DE7,Hessen,2023,EUR_HAB,57300,p
+DE71,Darmstadt,2023,EUR_HAB,64100,p
+DE72,Gießen,2023,EUR_HAB,43400,p
+DE73,Kassel,2023,EUR_HAB,46800,p
+DE8,Mecklenburg-Vorpommern,2023,EUR_HAB,37400,p
+DE80,Mecklenburg-Vorpommern,2023,EUR_HAB,37400,p
+DE9,Niedersachsen,2023,EUR_HAB,46400,p
+DE91,Braunschweig,2023,EUR_HAB,55900,p
+DE92,Hannover,2023,EUR_HAB,48300,p
+DE93,Lüneburg,2023,EUR_HAB,36500,p
+DE94,Weser-Ems,2023,EUR_HAB,45700,p
+DEA,Nordrhein-Westfalen,2023,EUR_HAB,47600,p
+DEA1,Düsseldorf,2023,EUR_HAB,50700,p
+DEA2,Köln,2023,EUR_HAB,51600,p
+DEA3,Münster,2023,EUR_HAB,41700,p
+DEA4,Detmold,2023,EUR_HAB,46500,p
+DEA5,Arnsberg,2023,EUR_HAB,42900,p
+DEB,Rheinland-Pfalz,2023,EUR_HAB,44200,p
+DEB1,Koblenz,2023,EUR_HAB,41900,p
+DEB2,Trier,2023,EUR_HAB,38600,p
+DEB3,Rheinhessen-Pfalz,2023,EUR_HAB,47300,p
+DEC,Saarland,2023,EUR_HAB,41800,p
+DEC0,Saarland,2023,EUR_HAB,41800,p
+DED,Sachsen,2023,EUR_HAB,39000,p
+DED2,Dresden,2023,EUR_HAB,39900,p
+DED4,Chemnitz,2023,EUR_HAB,35500,p
+DED5,Leipzig,2023,EUR_HAB,42400,p
+DEE,Sachsen-Anhalt,2023,EUR_HAB,36400,p
+DEE0,Sachsen-Anhalt,2023,EUR_HAB,36400,p
+DEF,Schleswig-Holstein,2023,EUR_HAB,41500,p
+DEF0,Schleswig-Holstein,2023,EUR_HAB,41500,p
+DEG,Thüringen,2023,EUR_HAB,36400,p
+DEG0,Thüringen,2023,EUR_HAB,36400,p
+EE,Estonia,2023,EUR_HAB,28100,
+EE0,Eesti,2023,EUR_HAB,28100,
+EE00,Eesti,2023,EUR_HAB,28100,
+IE,Ireland,2023,EUR_HAB,99100,
+IE0,Ireland,2023,EUR_HAB,99100,
+IE04,Northern and Western,2023,EUR_HAB,47500,
+IE05,Southern,2023,EUR_HAB,104200,
+IE06,Eastern and Midland,2023,EUR_HAB,114200,
+EL,Greece,2023,EUR_HAB,21300,p
+EL3,Attiki,2023,EUR_HAB,29700,p
+EL30,Attiki,2023,EUR_HAB,29700,p
+EL4,"Nisia Aigaiou, Kriti",2023,EUR_HAB,18300,p
+EL41,Voreio Aigaio,2023,EUR_HAB,13100,p
+EL42,Notio Aigaio,2023,EUR_HAB,21600,p
+EL43,Kriti,2023,EUR_HAB,18300,p
+EL5,Voreia Elláda,2023,EUR_HAB,15900,p
+EL51,"Anatoliki Makedonia, Thraki",2023,EUR_HAB,13800,p
+EL52,Kentriki Makedonia,2023,EUR_HAB,17000,p
+EL53,Dytiki Makedonia,2023,EUR_HAB,15500,p
+EL54,Ipeiros,2023,EUR_HAB,13800,p
+EL6,Kentriki Elláda,2023,EUR_HAB,17000,p
+EL61,Thessalia,2023,EUR_HAB,16300,p
+EL62,Ionia Nisia,2023,EUR_HAB,19500,p
+EL63,Dytiki Elláda,2023,EUR_HAB,15200,p
+EL64,Sterea Elláda,2023,EUR_HAB,18500,p
+EL65,Peloponnisos,2023,EUR_HAB,17800,p
+ES,Spain,2023,EUR_HAB,31000,p
+ES1,Noroeste,2023,EUR_HAB,28500,p
+ES11,Galicia,2023,EUR_HAB,28700,p
+ES12,Principado de Asturias,2023,EUR_HAB,28100,p
+ES13,Cantabria,2023,EUR_HAB,28400,p
+ES2,Noreste,2023,EUR_HAB,37000,p
+ES21,País Vasco,2023,EUR_HAB,39000,p
+ES22,Comunidad Foral de Navarra,2023,EUR_HAB,37000,p
+ES23,La Rioja,2023,EUR_HAB,32400,p
+ES24,Aragón,2023,EUR_HAB,34700,p
+ES3,Comunidad de Madrid,2023,EUR_HAB,42600,p
+ES30,Comunidad de Madrid,2023,EUR_HAB,42600,p
+ES4,Centro (ES),2023,EUR_HAB,26700,p
+ES41,Castilla y León,2023,EUR_HAB,29300,p
+ES42,Castilla-La Mancha,2023,EUR_HAB,25100,p
+ES43,Extremadura,2023,EUR_HAB,23900,p
+ES5,Este,2023,EUR_HAB,32200,p
+ES51,Cataluña,2023,EUR_HAB,35600,p
+ES52,Comunitat Valenciana,2023,EUR_HAB,26500,p
+ES53,Illes Balears,2023,EUR_HAB,34000,p
+ES6,Sur,2023,EUR_HAB,23500,p
+ES61,Andalucía,2023,EUR_HAB,23200,p
+ES62,Región de Murcia,2023,EUR_HAB,25500,p
+ES63,Ciudad de Ceuta,2023,EUR_HAB,22400,p
+ES64,Ciudad de Melilla,2023,EUR_HAB,20500,p
+ES7,Canarias,2023,EUR_HAB,24300,p
+ES70,Canarias,2023,EUR_HAB,24300,p
+ESZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+ESZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+FR,France,2023,EUR_HAB,41300,p
+FR1,Ile de France,2023,EUR_HAB,66800,p
+FR10,Ile de France,2023,EUR_HAB,66800,p
+FRB,Centre — Val de Loire,2023,EUR_HAB,34800,p
+FRB0,Centre — Val de Loire,2023,EUR_HAB,34800,p
+FRC,Bourgogne-Franche-Comté,2023,EUR_HAB,33300,p
+FRC1,Bourgogne,2023,EUR_HAB,34700,p
+FRC2,Franche-Comté,2023,EUR_HAB,31200,p
+FRD,Normandie,2023,EUR_HAB,34500,p
+FRD1,Basse-Normandie,2023,EUR_HAB,33900,p
+FRD2,Haute-Normandie,2023,EUR_HAB,35000,p
+FRE,Hauts-de-France,2023,EUR_HAB,32000,p
+FRE1,Nord-Pas de Calais,2023,EUR_HAB,32600,p
+FRE2,Picardie,2023,EUR_HAB,30700,p
+FRF,Grand Est,2023,EUR_HAB,34600,p
+FRF1,Alsace,2023,EUR_HAB,37900,p
+FRF2,Champagne-Ardenne,2023,EUR_HAB,37000,p
+FRF3,Lorraine,2023,EUR_HAB,30500,p
+FRG,Pays de la Loire,2023,EUR_HAB,36700,p
+FRG0,Pays de la Loire,2023,EUR_HAB,36700,p
+FRH,Bretagne,2023,EUR_HAB,35400,p
+FRH0,Bretagne,2023,EUR_HAB,35400,p
+FRI,Nouvelle-Aquitaine,2023,EUR_HAB,35500,p
+FRI1,Aquitaine,2023,EUR_HAB,36800,p
+FRI2,Limousin,2023,EUR_HAB,31500,p
+FRI3,Poitou-Charentes,2023,EUR_HAB,34500,p
+FRJ,Occitanie,2023,EUR_HAB,35100,p
+FRJ1,Languedoc-Roussillon,2023,EUR_HAB,32400,p
+FRJ2,Midi-Pyrénées,2023,EUR_HAB,37600,p
+FRK,Auvergne-Rhône-Alpes,2023,EUR_HAB,40900,p
+FRK1,Auvergne,2023,EUR_HAB,33600,p
+FRK2,Rhône-Alpes,2023,EUR_HAB,42400,p
+FRL,Provence-Alpes-Côte d’Azur,2023,EUR_HAB,40500,p
+FRL0,Provence-Alpes-Côte d’Azur,2023,EUR_HAB,40500,p
+FRM,Corse,2023,EUR_HAB,36000,p
+FRM0,Corse,2023,EUR_HAB,36000,p
+FRY,RUP FR — Régions Ultrapériphériques Françaises,2023,EUR_HAB,24000,p
+FRY1,Guadeloupe,2023,EUR_HAB,27500,p
+FRY2,Martinique,2023,EUR_HAB,28500,p
+FRY3,Guyane,2023,EUR_HAB,17700,p
+FRY4,La Réunion,2023,EUR_HAB,26700,p
+FRY5,Mayotte,2023,EUR_HAB,12000,p
+FRZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+FRZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+HR,Croatia,2023,EUR_HAB,20500,
+HR0,Hrvatska,2023,EUR_HAB,20500,
+HR02,Panonska Hrvatska,2023,EUR_HAB,13900,
+HR03,Jadranska Hrvatska,2023,EUR_HAB,19200,
+HR05,Grad Zagreb,2023,EUR_HAB,34500,
+HR06,Sjeverna Hrvatska,2023,EUR_HAB,17300,
+IT,Italy,2023,EUR_HAB,36300,
+ITC,Nord-Ovest,2023,EUR_HAB,45000,
+ITC1,Piemonte,2023,EUR_HAB,37400,
+ITC2,Valle d’Aosta/Vallée d’Aoste,2023,EUR_HAB,47200,
+ITC3,Liguria,2023,EUR_HAB,38800,
+ITC4,Lombardia,2023,EUR_HAB,49100,
+ITF,Sud,2023,EUR_HAB,24300,
+ITF1,Abruzzo,2023,EUR_HAB,31100,
+ITF2,Molise,2023,EUR_HAB,27200,
+ITF3,Campania,2023,EUR_HAB,23700,
+ITF4,Puglia,2023,EUR_HAB,23600,
+ITF5,Basilicata,2023,EUR_HAB,27700,
+ITF6,Calabria,2023,EUR_HAB,21200,
+ITG,Isole,2023,EUR_HAB,23300,
+ITG1,Sicilia,2023,EUR_HAB,22300,
+ITG2,Sardegna,2023,EUR_HAB,26600,
+ITH,Nord-Est,2023,EUR_HAB,42800,
+ITH1,Provincia Autonoma di Bolzano/Bozen,2023,EUR_HAB,61500,
+ITH2,Provincia Autonoma di Trento,2023,EUR_HAB,46800,
+ITH3,Veneto,2023,EUR_HAB,40700,
+ITH4,Friuli-Venezia Giulia,2023,EUR_HAB,37700,
+ITH5,Emilia-Romagna,2023,EUR_HAB,43700,
+ITI,Centro (IT),2023,EUR_HAB,39000,
+ITI1,Toscana,2023,EUR_HAB,38100,
+ITI2,Umbria,2023,EUR_HAB,31400,
+ITI3,Marche,2023,EUR_HAB,33300,
+ITI4,Lazio,2023,EUR_HAB,42200,
+ITZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+ITZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+CY,Cyprus,2023,EUR_HAB,33900,
+CY0,Kýpros,2023,EUR_HAB,33900,
+CY00,Kýpros,2023,EUR_HAB,33900,
+LV,Latvia,2023,EUR_HAB,21000,
+LV0,Latvija,2023,EUR_HAB,21000,
+LV00,Latvija,2023,EUR_HAB,21000,
+LVZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+LVZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+LT,Lithuania,2023,EUR_HAB,25900,
+LT0,Lietuva,2023,EUR_HAB,25900,
+LT01,Sostinės regionas,2023,EUR_HAB,39400,
+LT02,Vidurio ir vakarų Lietuvos regionas,2023,EUR_HAB,20100,
+LU,Luxembourg,2023,EUR_HAB,123000,
+LU0,Luxembourg,2023,EUR_HAB,123000,
+LU00,Luxembourg,2023,EUR_HAB,123000,
+HU,Hungary,2023,EUR_HAB,20600,
+HU1,Közép-Magyarország,2023,EUR_HAB,32700,
+HU11,Budapest,2023,EUR_HAB,44700,
+HU12,Pest,2023,EUR_HAB,17600,
+HU2,Dunántúl,2023,EUR_HAB,16700,
+HU21,Közép-Dunántúl,2023,EUR_HAB,18000,
+HU22,Nyugat-Dunántúl,2023,EUR_HAB,18200,
+HU23,Dél-Dunántúl,2023,EUR_HAB,13500,
+HU3,Alföld és Észak,2023,EUR_HAB,13700,
+HU31,Észak-Magyarország,2023,EUR_HAB,13000,
+HU32,Észak-Alföld,2023,EUR_HAB,13400,
+HU33,Dél-Alföld,2023,EUR_HAB,14600,
+HUZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+HUZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+MT,Malta,2023,EUR_HAB,37800,
+MT0,Malta,2023,EUR_HAB,37700,
+MT00,Malta,2023,EUR_HAB,37700,
+MTZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+MTZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+NL,Netherlands,2023,EUR_HAB,58700,
+NL1,Noord-Nederland,2023,EUR_HAB,46400,
+NL11,Groningen,2023,EUR_HAB,53900,
+NL12,Friesland (NL),2023,EUR_HAB,43200,
+NL13,Drenthe,2023,EUR_HAB,41600,
+NL2,Oost-Nederland,2023,EUR_HAB,49300,
+NL21,Overijssel,2023,EUR_HAB,50300,
+NL22,Gelderland,2023,EUR_HAB,49400,
+NL23,Flevoland,2023,EUR_HAB,46300,
+NL3,West-Nederland,2023,EUR_HAB,65700,
+NL32,Noord-Holland,2023,EUR_HAB,77300,
+NL34,Zeeland,2023,EUR_HAB,50100,
+NL35,Utrecht,2023,EUR_HAB,70500,
+NL36,Zuid-Holland,2023,EUR_HAB,56400,
+NL4,Zuid-Nederland,2023,EUR_HAB,57100,
+NL41,Noord-Brabant,2023,EUR_HAB,60600,
+NL42,Limburg (NL),2023,EUR_HAB,49000,
+NLZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+NLZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+AT,Austria,2023,EUR_HAB,52300,
+AT1,Ostösterreich,2023,EUR_HAB,51200,
+AT11,Burgenland,2023,EUR_HAB,37500,
+AT12,Niederösterreich,2023,EUR_HAB,43300,
+AT13,Wien,2023,EUR_HAB,60200,
+AT2,Südösterreich,2023,EUR_HAB,48700,
+AT21,Kärnten,2023,EUR_HAB,49700,
+AT22,Steiermark,2023,EUR_HAB,48300,
+AT3,Westösterreich,2023,EUR_HAB,55700,
+AT31,Oberösterreich,2023,EUR_HAB,53200,
+AT32,Salzburg,2023,EUR_HAB,63400,
+AT33,Tirol,2023,EUR_HAB,55200,
+AT34,Vorarlberg,2023,EUR_HAB,54700,
+ATZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+ATZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+PL,Poland,2023,EUR_HAB,20000,
+PL2,Makroregion południowy,2023,EUR_HAB,19400,
+PL21,Małopolskie,2023,EUR_HAB,17800,
+PL22,Śląskie,2023,EUR_HAB,20600,
+PL4,Makroregion północno-zachodni,2023,EUR_HAB,18900,
+PL41,Wielkopolskie,2023,EUR_HAB,20900,
+PL42,Zachodniopomorskie,2023,EUR_HAB,16400,
+PL43,Lubuskie,2023,EUR_HAB,15900,
+PL5,Makroregion południowo-zachodni,2023,EUR_HAB,20100,
+PL51,Dolnośląskie,2023,EUR_HAB,21400,
+PL52,Opolskie,2023,EUR_HAB,16100,
+PL6,Makroregion północny,2023,EUR_HAB,16900,
+PL61,Kujawsko-pomorskie,2023,EUR_HAB,16000,
+PL62,Warmińsko-mazurskie,2023,EUR_HAB,14100,
+PL63,Pomorskie,2023,EUR_HAB,19100,
+PL7,Makroregion centralny,2023,EUR_HAB,17700,
+PL71,Łódzkie,2023,EUR_HAB,19000,
+PL72,Świętokrzyskie,2023,EUR_HAB,14900,
+PL8,Makroregion wschodni,2023,EUR_HAB,14300,
+PL81,Lubelskie,2023,EUR_HAB,13800,
+PL82,Podkarpackie,2023,EUR_HAB,14300,
+PL84,Podlaskie,2023,EUR_HAB,15400,
+PL9,Makroregion województwo mazowieckie,2023,EUR_HAB,31400,
+PL91,Warszawski stołeczny,2023,EUR_HAB,40200,
+PL92,Mazowiecki regionalny,2023,EUR_HAB,18100,
+PT,Portugal,2023,EUR_HAB,25600,
+PT1,Continente,2023,EUR_HAB,25600,
+PT11,Norte,2023,EUR_HAB,21900,
+PT15,Algarve,2023,EUR_HAB,27500,
+PT19,Centro (PT),2023,EUR_HAB,22100,
+PT1A,Grande Lisboa,2023,EUR_HAB,40100,
+PT1B,Península de Setúbal,2023,EUR_HAB,17100,
+PT1C,Alentejo,2023,EUR_HAB,24300,
+PT1D,Oeste e Vale do Tejo,2023,EUR_HAB,20200,
+PT2,Região Autónoma dos Açores,2023,EUR_HAB,22300,
+PT20,Região Autónoma dos Açores,2023,EUR_HAB,22300,
+PT3,Região Autónoma da Madeira,2023,EUR_HAB,27300,
+PT30,Região Autónoma da Madeira,2023,EUR_HAB,27300,
+PTZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+PTZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+RO,Romania,2023,EUR_HAB,16900,
+RO1,Macroregiunea Unu,2023,EUR_HAB,15700,
+RO11,Nord-Vest,2023,EUR_HAB,15600,
+RO12,Centru,2023,EUR_HAB,15700,
+RO2,Macroregiunea Doi,2023,EUR_HAB,11600,
+RO21,Nord-Est,2023,EUR_HAB,10500,
+RO22,Sud-Est,2023,EUR_HAB,13000,
+RO3,Macroregiunea Trei,2023,EUR_HAB,24900,
+RO31,Sud-Muntenia,2023,EUR_HAB,12100,
+RO32,Bucureşti-Ilfov,2023,EUR_HAB,40800,
+RO4,Macroregiunea Patru,2023,EUR_HAB,15200,
+RO41,Sud-Vest Oltenia,2023,EUR_HAB,13300,
+RO42,Vest,2023,EUR_HAB,17300,
+ROZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+ROZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+SI,Slovenia,2023,EUR_HAB,30200,
+SI0,Slovenija,2023,EUR_HAB,30200,
+SI03,Vzhodna Slovenija,2023,EUR_HAB,24100,
+SI04,Zahodna Slovenija,2023,EUR_HAB,36900,
+SK,Slovakia,2023,EUR_HAB,22600,
+SK0,Slovensko,2023,EUR_HAB,22600,
+SK01,Bratislavský kraj,2023,EUR_HAB,46100,
+SK02,Západné Slovensko,2023,EUR_HAB,21100,
+SK03,Stredné Slovensko,2023,EUR_HAB,18700,
+SK04,Východné Slovensko,2023,EUR_HAB,16600,
+FI,Finland,2023,EUR_HAB,48900,
+FI1,Manner-Suomi,2023,EUR_HAB,48900,
+FI19,Länsi-Suomi,2023,EUR_HAB,44400,
+FI1B,Helsinki-Uusimaa,2023,EUR_HAB,62200,
+FI1C,Etelä-Suomi,2023,EUR_HAB,42200,
+FI1D,Pohjois- ja Itä-Suomi,2023,EUR_HAB,41500,
+FI2,Åland,2023,EUR_HAB,53800,
+FI20,Åland,2023,EUR_HAB,53800,
+FIZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+FIZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+SE,Sweden,2023,EUR_HAB,50500,
+SE1,Östra Sverige,2023,EUR_HAB,58200,
+SE11,Stockholm,2023,EUR_HAB,68700,
+SE12,Östra Mellansverige,2023,EUR_HAB,43600,
+SE2,Södra Sverige,2023,EUR_HAB,46300,
+SE21,Småland med öarna,2023,EUR_HAB,43100,
+SE22,Sydsverige,2023,EUR_HAB,42700,
+SE23,Västsverige,2023,EUR_HAB,50300,
+SE3,Norra Sverige,2023,EUR_HAB,43000,
+SE31,Norra Mellansverige,2023,EUR_HAB,38700,
+SE32,Mellersta Norrland,2023,EUR_HAB,43300,
+SE33,Övre Norrland,2023,EUR_HAB,49800,
+SEZ,Extra-Regio NUTS 1,2023,EUR_HAB,,
+SEZZ,Extra-Regio NUTS 2,2023,EUR_HAB,,
+NO,Norway,2023,EUR_HAB,,
+NO0,Norge,2023,EUR_HAB,,
+NO02,Innlandet,2023,EUR_HAB,,
+NO06,Trøndelag,2023,EUR_HAB,,
+NO07,Nord-Norge,2023,EUR_HAB,,
+NO08,Oslo og Viken,2023,EUR_HAB,,
+NO09,Agder og Sør-Østlandet,2023,EUR_HAB,,
+NO0A,Vestlandet,2023,EUR_HAB,,
+NO0B,Svalbard og Jan Mayen,2023,EUR_HAB,,
+NOZ,Extra-Regio level 1,2023,EUR_HAB,,
+NOZZ,Extra-Regio level 2,2023,EUR_HAB,,
+CH,Switzerland,2023,EUR_HAB,,
+CH0,Schweiz/Suisse/Svizzera,2023,EUR_HAB,,
+CH01,Région lémanique,2023,EUR_HAB,,
+CH02,Espace Mittelland,2023,EUR_HAB,,
+CH03,Nordwestschweiz,2023,EUR_HAB,,
+CH04,Zürich,2023,EUR_HAB,,
+CH05,Ostschweiz,2023,EUR_HAB,,
+CH06,Zentralschweiz,2023,EUR_HAB,,
+CH07,Ticino,2023,EUR_HAB,,
+ME,Montenegro,2023,EUR_HAB,11300,
+ME0,Crna Gora,2023,EUR_HAB,11300,
+ME00,Crna Gora,2023,EUR_HAB,11300,
+MK,North Macedonia,2023,EUR_HAB,8000,e
+MK0,Severna Makedonija,2023,EUR_HAB,8000,e
+MK00,Severna Makedonija,2023,EUR_HAB,8000,e
+AL,Albania,2023,EUR_HAB,,
+AL0,Shqipëria,2023,EUR_HAB,,
+AL01,Veri,2023,EUR_HAB,,
+AL02,Qender,2023,EUR_HAB,,
+AL03,Jug,2023,EUR_HAB,,
+RS,Serbia,2023,EUR_HAB,11400,p
+RS1,Srbija - sever,2023,EUR_HAB,14900,p
+RS11,Beogradski region,2023,EUR_HAB,19300,p
+RS12,Region Vojvodine,2023,EUR_HAB,10800,p
+RS2,Srbija - jug,2023,EUR_HAB,7500,p
+RS21,Region Sumadije i Zapadne Srbije,2023,EUR_HAB,7100,p
+RS22,Region Juzne i Istocne Srbije,2023,EUR_HAB,8100,p
+RSZ,Extra-Regio level 1,2023,EUR_HAB,,
+RSZZ,Extra-Regio level 2,2023,EUR_HAB,,
+TR,Türkiye,2023,EUR_HAB,11900,
+TR1,İstanbul,2023,EUR_HAB,19100,
+TR10,İstanbul,2023,EUR_HAB,19100,
+TR2,Batı Marmara,2023,EUR_HAB,12600,
+TR21,"Tekirdağ, Edirne, Kırklareli",2023,EUR_HAB,13900,
+TR22,"Balıkesir, Çanakkale",2023,EUR_HAB,11100,
+TR3,Ege,2023,EUR_HAB,11600,
+TR31,İzmir,2023,EUR_HAB,13700,
+TR32,"Aydın, Denizli, Muğla",2023,EUR_HAB,10200,
+TR33,"Manisa, Afyonkarahisar, Kütahya, Uşak",2023,EUR_HAB,9900,
+TR4,Doğu Marmara,2023,EUR_HAB,14000,
+TR41,"Bursa, Eskişehir, Bilecik",2023,EUR_HAB,12400,
+TR42,"Kocaeli, Sakarya, Düzce, Bolu, Yalova",2023,EUR_HAB,15800,
+TR5,Batı Anadolu,2023,EUR_HAB,15600,
+TR51,Ankara,2023,EUR_HAB,18400,
+TR52,"Konya, Karaman",2023,EUR_HAB,9500,
+TR6,Akdeniz,2023,EUR_HAB,9400,
+TR61,"Antalya, Isparta, Burdur",2023,EUR_HAB,12400,
+TR62,"Adana, Mersin",2023,EUR_HAB,9200,
+TR63,"Hatay, Kahramanmaraş, Osmaniye",2023,EUR_HAB,7000,
+TR7,Orta Anadolu,2023,EUR_HAB,9000,
+TR71,"Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",2023,EUR_HAB,9200,
+TR72,"Kayseri, Sivas, Yozgat",2023,EUR_HAB,8800,
+TR8,Batı Karadeniz,2023,EUR_HAB,8100,
+TR81,"Zonguldak, Karabük, Bartın",2023,EUR_HAB,8700,
+TR82,"Kastamonu, Çankırı, Sinop",2023,EUR_HAB,8900,
+TR83,"Samsun, Tokat, Çorum, Amasya",2023,EUR_HAB,7700,
+TR9,Doğu Karadeniz,2023,EUR_HAB,7200,
+TR90,"Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",2023,EUR_HAB,7200,
+TRA,Kuzeydoğu Anadolu,2023,EUR_HAB,6700,
+TRA1,"Erzurum, Erzincan, Bayburt",2023,EUR_HAB,7700,
+TRA2,"Ağrı, Kars, Iğdır, Ardahan",2023,EUR_HAB,5700,
+TRB,Ortadoğu Anadolu,2023,EUR_HAB,6000,
+TRB1,"Malatya, Elazığ, Bingöl, Tunceli",2023,EUR_HAB,7300,
+TRB2,"Van, Muş, Bitlis, Hakkari",2023,EUR_HAB,4900,
+TRC,Güneydoğu Anadolu,2023,EUR_HAB,5800,
+TRC1,"Gaziantep, Adıyaman, Kilis",2023,EUR_HAB,7000,
+TRC2,"Şanlıurfa, Diyarbakır",2023,EUR_HAB,4600,
+TRC3,"Mardin, Batman, Şırnak, Siirt",2023,EUR_HAB,6100,

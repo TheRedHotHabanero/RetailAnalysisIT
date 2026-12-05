@@ -145,6 +145,13 @@ The working dataset includes 21 territorial units: 19 regions and the autonomous
 provinces of Bolzano/Bozen and Trento separately. ISTAT and Eurostat use different 
 territory codes for some unitsб these codes are matched in the data preparation script.
 
+The Python script \texttt{scripts/prepare\_regional\_data.py} selects the 2023 observations
+from the saved ISTAT data and matches them with the Eurostat GDP data using the territorial
+codes. It calculates the percentage of retail enterprises with 0--9 persons employed.
+The resulting dataset contains one row per territory, with its name, source codes, year,
+enterprise counts, calculated percentage, GDP per capita and any observation status codes
+supplied by the sources.
+
 \section{Method}
 
 \section{Results and Findings}
