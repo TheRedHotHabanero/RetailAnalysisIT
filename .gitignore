@@ -1,0 +1,25 @@
+# LaTeX build files (the final report.pdf remains tracked).
+report/build/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.xdv
+
+# Course materials are kept locally, not redistributed.
+ProgrammingProjectRubric.pdf
+ProgrammingProjectRubric_RU.pdf
+
+# Python and notebook artifacts.
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
