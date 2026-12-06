@@ -40,16 +40,16 @@ This topic for research directly comes from my personal experience as an interna
 It is clear that politics and social aspects will be hard for me to interpret as a non-social scientist,
 and I decided to remember what other questions do I have about Italy that I would like to answer. 
 
-The first question that came to my mind was about small enterprises in Italy, since there are a lot of them
+The first issue that came to my mind was about small enterprises in Italy, since there are a lot of them
 right around me, while in my country of origin mostly big enterprises and corporations are represented. 
-After a few weeks of living in Italy the question stayed open. So, I decided to check what could be the 
+After a few weeks of living in Milan the question remained open. So, I decided to check what could be the 
 possible dependencies, at least regarding open 
 official datasets and sources. The question about micro-enterprises emerged in my head one more time after recent protest in Italy, 
 but it cannot be studied in this project, because it is a very recent event and there are no official datasets 
 about it yet.
 
 I think this topic is important because micro-enterprises are common in EU trade
-(Eurostat, n.d.-b). This makes their distribution across Italian regions worth examining.
+(\hyperlink{bib-eurostat-trade}{Eurostat, n.d.-b}). This makes their distribution across Italian regions worth examining.
 
 I will not hide that AI agent helped me to formulate a good sounding research question based on 
 personal experience mentioned above and interests and also to understand if there are some open and big enough 
@@ -58,25 +58,26 @@ datasets that could be used for this research.
 \subsection{Background Literature}
 
 I started by looking for official data and then searched for literature to put the
-research question in context. Eurostat (n.d.-b) reports that 93.7\% of EU
+research question in context. \hyperlink{bib-eurostat-trade}{Eurostat (n.d.-b)} reports that 93.7\% of EU
 distributive trade enterprises had fewer than 10 persons employed in 2023. This
 sector also includes wholesale trade and motor vehicle trade and repair, not only
-retail. The OECD (2026) reports that approximately 95\% of EU retail firms were
+retail. The \hyperlink{bib-oecd}{OECD (2026)} reports that approximately 95\% of EU retail firms were
 micro-enterprises in the same year.
 
-Italian studies highlight the role of retail regulation. Schivardi and Viviano
-(2011) found that entry barriers for large stores were associated with higher
-profit margins and lower productivity among existing retailers. Viviano (2008)
+Italian studies highlight the role of retail regulation. \hyperlink{bib-schivardi}{Schivardi and Viviano
+(2011)} found that entry barriers for large stores were associated with higher
+profit margins and lower productivity among existing retailers. \hyperlink{bib-viviano}{Viviano (2008)}
 found that retail employment did not decline in regions with less stringent entry
-rules and reported a recomposition of employment in small shops. Rizzica, Roma
-and Rovigatti (2020) estimated that flexible opening hours increased retail
+rules and reported a recomposition of employment in small shops. \hyperlink{bib-rizzica}{Rizzica, Roma
+and Rovigatti (2020)} estimated that flexible opening hours increased retail
 employment by about 3\% and the number of shops by about 2\% in affected
 municipalities, with employment effects concentrated in larger outlets.
 
-Hopenhayn (2016) discusses a positive association between firm size and GDP per
+\hyperlink{bib-hopenhayn}{Hopenhayn (2016)} discusses a positive association between firm size and GDP per
 capita across countries, considering differences in entry, productivity and returns
-to scale as possible explanations. This motivates examining whether GDP and
-enterprise-size composition vary together across Italian territories. However, his
+to scale as possible explanations. This made me think that examining whether GDP and
+enterprise-size composition vary together across Italian territories could be interesting and meaningful. 
+However, his
 study concerns countries and firm size more broadly, not the share of retail
 micro-enterprises in Italian regions. Its finding does not establish a direction
 for this comparison. The Italian studies also indicate that regulation may matter
@@ -95,7 +96,7 @@ fewer than 10 persons across Italian regions?
 
 For this study, enterprises with fewer than 10 persons employed are referred to as 
 micro-enterprises, following the size classification described by 
-Eurostat (n.d.-b).
+\hyperlink{bib-eurostat-trade}{Eurostat (n.d.-b)}.
 
 \noindent\textbf{Outcome variable:}
 The percentage of active retail enterprises with 0-9 persons employed
@@ -119,8 +120,8 @@ knowledge about it, so I will not make any assumptions about the direction of th
 
 \section{Dataset}
 
-The analysis uses 2023 data from the ISTAT (n.d.) register of active enterprises
-and Eurostat (n.d.-a) regional GDP statistics. For each territory, the outcome is 
+The analysis uses 2023 data from the \hyperlink{bib-istat}{ISTAT (n.d.)} register of active enterprises
+and \hyperlink{bib-gdp}{Eurostat (n.d.-a)} regional GDP statistics. For each territory, the outcome is 
 the number of active retail enterprises (ATECO 2007 division 47) with 0-9 persons employed, 
 divided by the total number of active enterprises in that sector. GDP per capita is measured 
 in euros per inhabitant at current prices. The enterprise data are assigned by the location 
@@ -131,14 +132,14 @@ provinces of Bolzano/Bozen and Trento separately. ISTAT and Eurostat use differe
 territory codes for some units, these codes are matched in the data preparation script.
 
 Figure~\ref{fig:italy-map} shows the locations of the 21 territorial units used in
-this study (Pizzuti et al., 2020). It is included for geographic
+this study (\hyperlink{bib-pizzuti}{Pizzuti et al., 2020}). It is included for geographic
 context. Its colours come from the original COVID-19 study and do not represent GDP
 or retail enterprises.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[height=0.48\textheight,keepaspectratio]{report/assets/italian_territories_pizzuti_2020.jpg}
-\caption{Italian territories. Source: Pizzuti et al. (2020), Figure 1,
+\caption{Italian territories. Source: \protect\hyperlink{bib-pizzuti}{Pizzuti et al. (2020)}, Figure 1,
 reproduced without changes under
 \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Colours indicate
 COVID-19 infection levels in the original study, not this project's data.}
@@ -377,6 +378,15 @@ interval of $[-0.841,-0.167]$ ($n=20$). The negative slope remains, but its
 estimated magnitude becomes smaller. The main analysis retains Bolzano/Bozen.
 Its exclusion is only a comparison, not a correction for an identified error.
 
+\medskip\noindent\textbf{Answer to the research question.}
+Across the observed territories in 2023, higher GDP per capita is associated
+with a lower share of retail enterprises employing fewer than 10 persons. The
+regression gives a general description of this negative trend, but it does not
+explain its causes or account for all differences between territories. The
+residual spread and sensitivity to Bolzano/Bozen limit the precision and
+robustness of the fitted relationship. Other factors, including retail regulation
+and urbanisation, may also matter but are not examined in this model.
+
 \subsection{Limitations}
 
 This analysis compares 21 territories in a single year, so it cannot show changes over
@@ -403,23 +413,23 @@ separately rather than as the combined Trentino-Alto Adige region.
 \section{Bibliography}
 
 \begin{list}{}{\setlength{\leftmargin}{0pt}\setlength{\itemindent}{0pt}}
-\item Eurostat (n.d.-a) \textit{Gross domestic product (GDP) at current market prices by NUTS 2 region} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10R_2GDP} (Accessed: 5 December 2026).
+\item \hypertarget{bib-gdp}{}Eurostat (n.d.-a) \textit{Gross domestic product (GDP) at current market prices by NUTS 2 region} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10R_2GDP} (Accessed: 5 December 2026).
 
-\item Eurostat (n.d.-b) `Businesses in distributive trade sector', \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).
+\item \hypertarget{bib-eurostat-trade}{}Eurostat (n.d.-b) `Businesses in distributive trade sector', \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).
 
-\item Hopenhayn, H.A. (2016) `Firm size and development', \textit{Economía LACEA Journal}, 17(1), pp. 27-49. Available at: \url{https://doi.org/10.31389/eco.44} (Accessed: 6 December 2026).
+\item \hypertarget{bib-hopenhayn}{}Hopenhayn, H.A. (2016) `Firm size and development', \textit{Economía LACEA Journal}, 17(1), pp. 27-49. Available at: \url{https://doi.org/10.31389/eco.44} (Accessed: 6 December 2026).
 
-\item ISTAT (n.d.) \textit{Enterprises and persons employed: Size class and economic activity by territory} [Dataset]. Available at: \url{https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/183_277_DF_DICA_ASIAUE1P_5/1.0} (Accessed: 5 December 2026).
+\item \hypertarget{bib-istat}{}ISTAT (n.d.) \textit{Enterprises and persons employed: Size class and economic activity by territory} [Dataset]. Available at: \url{https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/183_277_DF_DICA_ASIAUE1P_5/1.0} (Accessed: 5 December 2026).
 
-\item OECD (2026) \textit{Local Retail, Global Trends: How Digital, Green and Skills Shifts in the EU are Reshaping SMEs in Towns and Cities}. Paris: OECD Publishing. Available at: \url{https://doi.org/10.1787/55e2edec-en} (Accessed: 5 December 2026).
+\item \hypertarget{bib-oecd}{}OECD (2026) \textit{Local Retail, Global Trends: How Digital, Green and Skills Shifts in the EU are Reshaping SMEs in Towns and Cities}. Paris: OECD Publishing. Available at: \url{https://doi.org/10.1787/55e2edec-en} (Accessed: 5 December 2026).
 
-\item Pizzuti, C., Socievole, A., Prasse, B. and Van Mieghem, P. (2020) `Network-based prediction of COVID-19 epidemic spreading in Italy', \textit{Applied Network Science}, 5, article 91, Figure 1. Available at: \url{https://doi.org/10.1007/s41109-020-00333-8} (Accessed: 5 December 2026). The \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC7670995/figure/Fig1/}{map} is reproduced under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\item \hypertarget{bib-pizzuti}{}Pizzuti, C., Socievole, A., Prasse, B. and Van Mieghem, P. (2020) `Network-based prediction of COVID-19 epidemic spreading in Italy', \textit{Applied Network Science}, 5, article 91, Figure 1. Available at: \url{https://doi.org/10.1007/s41109-020-00333-8} (Accessed: 5 December 2026). The \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC7670995/figure/Fig1/}{map} is reproduced under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
 
-\item Rizzica, L., Roma, G. and Rovigatti, G. (2020) \textit{The effects of shop opening hours deregulation: Evidence from Italy}. Bank of Italy, Working Paper No. 1281. Available at: \url{https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1281/en_tema_1281.pdf} (Accessed: 5 December 2026).
+\item \hypertarget{bib-rizzica}{}Rizzica, L., Roma, G. and Rovigatti, G. (2020) \textit{The effects of shop opening hours deregulation: Evidence from Italy}. Bank of Italy, Working Paper No. 1281. Available at: \url{https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1281/en_tema_1281.pdf} (Accessed: 5 December 2026).
 
-\item Schivardi, F. and Viviano, E. (2011) `Entry barriers in retail trade', \textit{The Economic Journal}, 121(551), pp. 145-170. Available at: \url{https://doi.org/10.1111/j.1468-0297.2009.02348.x} (Accessed: 6 December 2026).
+\item \hypertarget{bib-schivardi}{}Schivardi, F. and Viviano, E. (2011) `Entry barriers in retail trade', \textit{The Economic Journal}, 121(551), pp. 145-170. Available at: \url{https://doi.org/10.1111/j.1468-0297.2009.02348.x} (Accessed: 6 December 2026).
 
-\item Viviano, E. (2008) `Entry regulations and labour market outcomes: Evidence from the Italian retail trade sector', \textit{Labour Economics}, 15(6), pp. 1200-1222. Available at: \url{https://ideas.repec.org/a/eee/labeco/v15y2008i6p1200-1222.html} (Accessed: 6 December 2026).
+\item \hypertarget{bib-viviano}{}Viviano, E. (2008) `Entry regulations and labour market outcomes: Evidence from the Italian retail trade sector', \textit{Labour Economics}, 15(6), pp. 1200-1222. Available at: \url{https://ideas.repec.org/a/eee/labeco/v15y2008i6p1200-1222.html} (Accessed: 6 December 2026).
 \end{list}
 
 \section{AI Disclosure}
