@@ -1,5 +1,6 @@
 # LaTeX build files (the final report.pdf remains tracked).
 report/build/
+presentation/build/
 *.aux
 *.fdb_latexmk
 *.fls

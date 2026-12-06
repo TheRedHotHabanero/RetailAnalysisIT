@@ -1,0 +1,79 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\usepackage{graphicx}
+\usepackage{hyperref}
+\definecolor{unimiblue}{RGB}{0,51,102}
+\setbeamercolor{structure}{fg=unimiblue}
+\setbeamercolor{frametitle}{fg=unimiblue}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\begin{document}
+
+\begin{frame}{Small Retail Enterprises in Italy}
+\textbf{Karina Lirisman} \hfill Programming for Social Data Science
+
+\vspace{0.2cm}
+\textbf{Research question:} How is GDP per capita associated with the share of
+retail enterprises employing fewer than 10 persons across Italian territories?
+
+\smallskip
+\small Exploratory comparison of \textbf{21 territories} in 2023.
+GDP is in current euros per inhabitant, not adjusted for regional prices.
+
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.49\textwidth}
+\centering
+\includegraphics[width=\linewidth]{report/assets/gdp_by_territory.png}
+\end{column}
+\begin{column}{0.49\textwidth}
+\centering
+\includegraphics[width=\linewidth]{report/assets/retail_share_by_territory.png}
+\end{column}
+\end{columns}
+\vfill
+\scriptsize Sources: ISTAT ASIA and Eurostat, \texttt{nama\_10r\_2gdp}. The enterprise-share axis starts at 90\%.
+\end{frame}
+
+\begin{frame}{The observed association}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.61\textwidth}
+\centering
+\includegraphics[width=\linewidth]{report/assets/gdp_retail_regression_ci.png}
+\end{column}
+\begin{column}{0.37\textwidth}
+\small
+\textbf{Simple linear regression}\\[0.2cm]
+Each point is a territory. The shaded band is a pointwise 95\% confidence interval for the mean.
+
+\vspace{0.3cm}
+\textbf{Fitted equation}\\
+$\hat y = 99.596 - 0.846x$\\
+{\footnotesize $x$: GDP per capita in 10,000 euros.}
+
+\vspace{0.2cm}
+\textbf{Estimated slope}\\
+$-0.85$ percentage points per 10,000 euros of GDP per capita.
+
+\vspace{0.25cm}
+95\% CI: $[-1.21,-0.48]$\\
+$R^2=0.56$, $n=21$
+\end{column}
+\end{columns}
+\vfill
+\scriptsize Confidence intervals are conditional on model assumptions.
+\end{frame}
+
+\begin{frame}{Interpretation and limitations}
+\begin{itemize}
+  \item \textbf{Finding:} Higher GDP per capita is associated with a lower share of micro-enterprises across the observed territories.
+  \vspace{0.3cm}
+  \item \textbf{Sensitivity:} Excluding Bolzano/Bozen changes the estimated slope from $-0.85$ to $-0.50$ percentage points per 10,000 euros.
+  \vspace{0.3cm}
+  \item \textbf{Caution:} Only 21 territories in one year. Residual patterns and possible spatial dependence make the model assumptions uncertain.
+  \vspace{0.3cm}
+  \item \textbf{Conclusion:} An exploratory association, not evidence that GDP causes changes in retail structure.
+\end{itemize}
+\end{frame}
+
+\end{document}

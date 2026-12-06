@@ -8,6 +8,7 @@ Programming for Social Data Science, University of Milan. The project examines t
 - `scripts/` — data preparation, validation and analysis scripts.
 - `documents/` — background documents and locally retained course instructions.
 - `report/` — LaTeX source, images and build script. The compiled report is `report.pdf` in the project root.
+- `presentation/` — presentation source, build script and PDF.
 - `AI_PROMPTS.md` — selected AI prompts.
 
 ## Dependencies
@@ -28,6 +29,7 @@ python scripts/check_regional_data.py
 python scripts/descriptive_statistics.py
 python scripts/regression_analysis.py
 bash report/build.sh
+bash presentation/build.sh
 ```
 
 The scripts use the saved source data and overwrite the processed CSV and generated plots. The PDF build requires the existing wordmark and map images in `report/assets/`. Numerical results in the LaTeX report are entered manually and should be checked against the script output if the analysis changes.
