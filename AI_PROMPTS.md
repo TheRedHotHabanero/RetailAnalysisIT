@@ -4,7 +4,7 @@ This file records the user's prompts in English for the report's AI Disclosure s
 
 ## Prompts
 
-1. "Read the PDF file in my directory. I need to complete a project for my programming course, and I have chosen Python for the implementation. Prepare a Russian translation of the PDF and suggest project ideas, including which dataset to use and other relevant details."
+1. "Read the PDF file in my directory. I need to complete a project for my programming course, and I have chosen Python for the implementation. Prepare a Russian translation of the PDF."
 
 2. "I am an international student in Italy and do not yet know much about the country, including its social and political life. Suggest ten project ideas and suitable public, ideally well-cited datasets of an appropriate size for a student project. I would like research questions that help me understand current processes in Italy. As I understand it, scientific novelty is not expected for this project."
 
@@ -16,7 +16,6 @@ This file records the user's prompts in English for the report's AI Disclosure s
 already now some about italy and the whole eu and the percentage of data across different countries, 
 but maybe it is better to focus more on italian datasets if there are some. Investigate if there are 
 any official datasets about trade sector during the last 6 years."
-
 
 6. "Convert the Eurostat dataset in the raw data from JSON into a more human-readable format."
 

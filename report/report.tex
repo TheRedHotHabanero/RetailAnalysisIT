@@ -6,6 +6,7 @@
 \usepackage{graphicx}
 \usepackage{placeins}
 \usepackage{xcolor}
+\usepackage{xurl}
 \usepackage{hyperref}
 \definecolor{unimiblue}{RGB}{0,51,102}
 
@@ -62,7 +63,7 @@ The first question that came to my mind was about small enterprises in Italy, si
  comes to analyzing economic aspects.
 
 I am convinced that this topic is important for the EU, because small enterprises are a big part
-of the European economy. According to Eurostat (n.d.-b) [\ref{ref:eurostat-trade}], in 2023,
+of the European economy. According to Eurostat (n.d.-b), in 2023,
 93.7\% of enterprises in the EU's distributive trade sector had fewer than 10 persons employed.
 This figure refers to the number of enterprises in a sector that includes wholesale and retail trade
 and the repair of motor vehicles and motorcycles, not to the whole economy or to economic output.
@@ -88,26 +89,26 @@ The Eurostat review describes the structure of distributive trade in the EU by c
 and enterprise size. It reports that, in 2023, enterprises with fewer than 10 persons 
 employed represented 93.7\% of enterprises in this sector, while enterprises with 250 
 or more persons employed accounted for 9.8 million jobs and 600 billion euros in value 
-added (Eurostat, n.d.-b) [\ref{ref:eurostat-trade}]. These figures show that the share of 
+added (Eurostat, n.d.-b). These figures show that the share of 
 enterprises and their contribution to employment or value added are different measures. 
 The review covers wholesale and retail trade and motor vehicle trade and repair, 
 rather than retail trade alone.
 
 Other research has examined the role of regulation in Italian retail trade. 
-Schivardi and Viviano (2011) [\ref{ref:schivardi}] studied whether restrictions on the entry 
+Schivardi and Viviano (2011) studied whether restrictions on the entry 
 of large stores were associated with the performance of existing retailers after the 1998 
 reform. They found that stricter entry barriers were associated with higher profit 
-margins and lower productivity among existing firms. Similarly, Viviano (2008) [\ref{ref:viviano}] 
-compared Italian regions with different entry regulations and found that stronger barriers 
-were associated with lower employment growth in retail trade, increased competition from 
-large stores did not necessarily reduce employment in small business units.
+margins and lower productivity among existing firms. Viviano (2008) compared Italian
+regions with different entry regulations and found that employment in retail trade
+did not decline in regions with less stringent rules. The study also reported a
+recomposition of employment in small retail shops.
 
-More recently, Rizzica, Roma and Rovigatti (2020) [\ref{ref:rizzica}] studied the deregulation of 
+More recently, Rizzica, Roma and Rovigatti (2020) studied the deregulation of 
 shop opening hours in Italy. They estimated that allowing fully flexible opening hours increased 
 retail employment by about 3\% and the number of shops by about 2\% in affected municipalities, 
 with employment effects concentrated in larger outlets. Their study was published later but 
 examines a reform introduced in the late 1990s. At the European level, the 
-OECD (2026) [\ref{ref:oecd}] examined the digital and environmental transitions facing small 
+OECD (2026) examined the digital and environmental transitions facing small 
 retailers and reports that approximately 95\% of EU retail firms were micro-enterprises in 2023.
 
 The Italian studies address regulatory differences, whereas this project examines the 
@@ -115,6 +116,15 @@ association between regional GDP per capita and the share of retail enterprises 
 fewer than 10 persons employed across Italian regions. The Eurostat review provides 
 descriptive context but does not estimate this specific association. This does not 
 establish that the question is new. The analysis is exploratory and cannot identify causal effects.
+
+Hopenhayn (2016) discusses a positive association between firm size and GDP per
+capita across countries and considers differences in entry, productivity and
+returns to scale as possible explanations. This motivates examining whether an
+economic indicator and enterprise-size composition also vary together across
+Italian territories. However, that study considers countries and firm size more
+broadly, not the share of retail micro-enterprises within Italian regions. Its
+finding does not establish a direction for this specific comparison. The Italian
+retail studies also show that regulation may matter independently of GDP.
 
 
 \section{Research Statement}
@@ -129,7 +139,7 @@ fewer than 10 persons across Italian regions?
 
 For this study, enterprises with fewer than 10 persons employed are referred to as 
 micro-enterprises, following the size classification described by 
-Eurostat (n.d.-b) [\ref{ref:eurostat-trade}].
+Eurostat (n.d.-b).
 
 \noindent\textbf{Outcome variable:}
 The percentage of active retail enterprises with 0--9 persons employed
@@ -153,8 +163,8 @@ knowledge about it, so I will not make any assumptions about the direction of th
 
 \section{Dataset}
 
-The analysis uses 2023 data from the ISTAT register of active enterprises [\ref{ref:istat}] 
-and Eurostat regional GDP statistics [\ref{ref:gdp}]. For each territory, the outcome is 
+The analysis uses 2023 data from the ISTAT (n.d.) register of active enterprises
+and Eurostat (n.d.-a) regional GDP statistics. For each territory, the outcome is 
 the number of active retail enterprises (ATECO 2007 division 47) with 0--9 persons employed, 
 divided by the total number of active enterprises in that sector. GDP per capita is measured 
 in euros per inhabitant at current prices. The enterprise data are assigned by the location 
@@ -162,18 +172,18 @@ of the enterprise, not necessarily the locations of all its shops.
 
 The working dataset includes 21 territorial units: 19 regions and the autonomous 
 provinces of Bolzano/Bozen and Trento separately. ISTAT and Eurostat use different 
-territory codes for some unitsб these codes are matched in the data preparation script.
+territory codes for some units, these codes are matched in the data preparation script.
 
 Figure~\ref{fig:italy-map} shows the locations of the 21 territorial units used in
-this study (Pizzuti et al., 2020) [\ref{ref:italy-map}]. It is included for geographic
+this study (Pizzuti et al., 2020). It is included for geographic
 context; its colours come from the original COVID-19 study and do not represent GDP
 or retail enterprises.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[height=0.48\textheight,keepaspectratio]{report/assets/italian_territories_pizzuti_2020.jpg}
-\caption{Italian territories. Source: Pizzuti et al. (2020), Figure 1
-[\ref{ref:italy-map}]; reproduced without changes under
+\caption{Italian territories. Source: Pizzuti et al. (2020), Figure 1,
+reproduced without changes under
 \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Colours indicate
 COVID-19 infection levels in the original study, not this project's data.}
 \label{fig:italy-map}
@@ -188,32 +198,17 @@ supplied by the sources.
 
 \section{Method}
 
-To examine hypothesis mentioned in the research statement section, I will first compare 
-the variables using descriptive
-statistics and a scatter plot, and then assess their association using a simple linear
-model, provided that inspection of the data supports its use.
-
-\subsection{Data validation}
-
-Before the statistical analysis, the prepared dataset was checked using
-\texttt{scripts/check\_regional\_data.py}. The checks confirmed that it contains the
-21 expected territorial units, with no duplicate territory names or source codes, and
-that all observations refer to 2023. No values were missing in the required identifiers
-or analysis variables. Enterprise counts were non-negative, the total was positive and
-the number of enterprises with 0--9 persons employed did not exceed the total. The
-reported percentages were between 0 and 100 and agreed with the counts, allowing for
-rounding; GDP per capita was positive. No observation status codes were supplied for
-the selected enterprise counts or GDP values. These checks do not independently verify
-the accuracy of the source data or the territorial code correspondence.
+The prepared data were checked for the expected territories, duplicates, year,
+missing values, plausible counts, consistent shares, positive GDP and source status
+codes using \texttt{scripts/check\_regional\_data.py}. These checks do not independently
+verify the accuracy of the sources or the territorial code correspondence.
 
 \subsection{Descriptive statistics and scatter plot}
 
-After these checks, I used \texttt{scripts/descriptive\_statistics.py} to calculate
-descriptive statistics for GDP per capita and the percentage of retail enterprises
-with 0--9 persons employed. Each of the 21 territories has equal weight; the standard
-deviation uses the sample formula, with $n-1$ in the denominator. The results are
-shown in Table~\ref{tab:descriptive}. GDP is expressed in current euros per inhabitant,
-and the enterprise share is expressed as a percentage.
+I used the Python descriptive statistics script to summarise GDP per capita and
+the percentage of retail enterprises with 0--9 persons employed.
+Each territory has equal weight. Bar charts compare each variable across territories,
+and a scatter plot displays the paired values.
 
 For territory $i$, the enterprise share is calculated from the ISTAT counts as
 \[
@@ -236,8 +231,56 @@ $x_{(1)},\ldots,x_{(n)}$. Since $n=21$ is odd, the median is
 $x_{((n+1)/2)}=x_{(11)}$. The minimum and maximum are respectively $x_{(1)}$
 and $x_{(n)}$; the count is the number of non-missing values. These calculations
 are performed by pandas' \texttt{median}, \texttt{min}, \texttt{max} and
-\texttt{count} functions. The scatter plot uses the observed pairs of values and
-does not involve a fitted model.
+\texttt{count} functions.
+
+\subsection{Exploratory linear regression}
+
+Ordinary least squares (OLS) describes the linear association between GDP per
+capita $x_i$, measured in units of 10,000 current euros, and the enterprise share
+$y_i$, measured in percentage points. Each territory receives equal weight. The
+fitted coefficients minimise the sum of squared residuals $e_i=y_i-\hat y_i$:
+\[
+ \hat y_i=\hat\beta_0+\hat\beta_1x_i,\quad
+ \hat\beta_1=\frac{\sum_i(x_i-\bar x)(y_i-\bar y)}{\sum_i(x_i-\bar x)^2},\quad
+ \hat\beta_0=\bar y-\hat\beta_1\bar x,\quad
+ s_e^2=\frac{\sum_i e_i^2}{n-2}.
+\]
+Residual variance $s_e^2$ summarises the spread around the fitted line. A plot of
+residuals against GDP also shows where deviations occur, helping to assess possible
+curvature or changes in spread. A sensitivity check repeats the regression without
+Bolzano/Bozen while retaining it in the main analysis.
+
+The conventional standard error, 95\% confidence interval for the slope and
+two-sided test of $H_0\colon\beta_1=0$ are calculated as
+\[
+ SE(\hat\beta_1)=\sqrt{\frac{s_e^2}{\sum_i(x_i-\bar x)^2}},\quad
+ \hat\beta_1\pm t_{0.975,n-2}SE(\hat\beta_1),
+\]
+\[
+ t_{\rm obs}=\frac{\hat\beta_1}{SE(\hat\beta_1)},\quad
+ p=2P(T_{n-2}\geq |t_{\rm obs}|),\quad
+ R^2=1-\frac{\sum_i e_i^2}{\sum_i(y_i-\bar y)^2}.
+\]
+Here $T_{n-2}$ follows a $t$ distribution with $n-2$ degrees of freedom, and
+$R^2$ measures the fraction of observed variation explained by the fitted line.
+The pointwise 95\% confidence interval for the mean share at GDP value $x_0$ is
+\[
+ \hat y(x_0)\pm t_{0.975,n-2}s_e
+ \sqrt{\frac{1}{n}+\frac{(x_0-\bar x)^2}{\sum_i(x_i-\bar x)^2}}.
+\]
+It is not a prediction interval for a single territory or a simultaneous interval
+for the entire line. Exact small-sample inference assumes a linear mean relationship,
+independent normally distributed errors and constant error variance. Normality is
+not needed to calculate the OLS line itself. These assumptions are not established
+here. Calculations are reproduced by \texttt{scripts/regression\_analysis.py}.
+
+\section{Results and Findings}
+
+\subsection{Data checks and descriptive results}
+The checks found the 21 expected territories, no duplicate identifiers or missing
+required values, and no inconsistent counts, shares or GDP values. No source status
+codes were supplied for the selected observations. Table~\ref{tab:descriptive}
+summarises the two variables.
 
 \begin{table}[htbp]
 \centering
@@ -298,14 +341,18 @@ data is significant.
 \end{figure}
 
 \FloatBarrier
-\subsection{Exploratory linear regression}
+\subsection{Regression results}
+
+\noindent\textbf{Initial hypothesis.}
+The initial hypothesis proposed an association without specifying its direction.
+The null hypothesis stated that there was no linear association. The fitted slope
+is negative, and the conventional test provides evidence against the null under
+the model assumptions. It does not prove that the relationship could not arise by
+chance or that higher GDP causes the lower share.
 
 \noindent\textbf{Model and estimated equation.}
-I used ordinary least squares (OLS) to describe the linear association between
-the two variables, giving each territory equal weight. Figure~\ref{fig:regression}
-adds the fitted line to the scatter plot. Let $x_i$ be GDP per capita in units of
-10,000 current euros and $y_i$ the enterprise share in percentage points. The
-fitted equation for all 21 territories is
+Figure~\ref{fig:regression} adds the fitted line to the scatter plot. The fitted
+equation for all 21 territories is
 \[
   \hat{y}_i = 99.596 - 0.846 x_i.
 \]
@@ -313,6 +360,10 @@ The estimated slope means that a 10,000-euro higher GDP per capita is associated
 with a 0.846 percentage-point lower share, on average, in this linear model. The
 intercept describes the fitted value at zero GDP and is not substantively interpreted:
 zero is outside the observed range. The line is drawn only within that range.
+The negative association is consistent in direction with the broader association
+between GDP per capita and firm size discussed by Hopenhayn (2016), but the measures
+and geographic units differ. It neither confirms that study's mechanisms nor tests
+the effects of retail regulation studied by Schivardi and Viviano (2011).
 
 \begin{figure}[htbp]
 \centering
@@ -321,28 +372,12 @@ zero is outside the observed range. The line is drawn only within that range.
 \label{fig:regression}
 \end{figure}
 
-\noindent\textbf{Estimation and residual variance.}
-The fitted coefficients minimise the sum of squared residuals, where
-$e_i=y_i-\hat{y}_i$. Their formulas and the estimated residual variance are
-\[
- \hat\beta_1=\frac{\sum_i(x_i-\bar{x})(y_i-\bar{y})}
- {\sum_i(x_i-\bar{x})^2},\quad
- \hat\beta_0=\bar{y}-\hat\beta_1\bar{x},\quad
- s_e^2=\frac{\sum_i e_i^2}{n-2}.
-\]
-The estimated residual variance is 0.659 squared percentage points. It measures
-the dispersion of observed shares around the fitted line, with a degrees-of-freedom
-adjustment for the two estimated coefficients.
+\noindent\textbf{Residual variance.}
+The estimated residual variance is 0.659 squared percentage points.
 
 \medskip\noindent\textbf{Residual plot.}
-Figure~\ref{fig:residuals} shows each residual against GDP per capita. A positive
-residual means that the observed share is above the fitted line, while a negative
-residual means that it is below. Residual variance summarises their overall spread
-in one number, but the plot also shows where deviations occur. For example, a
-curved pattern could suggest that a straight line does not adequately describe the
-association, and a changing vertical spread could suggest non-constant variance.
-
-In this plot several observations at lower GDP values have negative residuals,
+Figure~\ref{fig:residuals} plots each residual against GDP per capita. Several
+observations at lower GDP values have negative residuals,
 while several in the middle and upper range have positive residuals. The observation
 at the highest GDP value has a large negative residual. This arrangement raises a
 question about the adequacy of the straight line, but the small number of observations
@@ -358,11 +393,6 @@ independence or normality of errors.
 \end{figure}
 
 \medskip\noindent\textbf{Standard error and confidence interval.}
-The conventional standard error and 95\% confidence interval for the slope are
-\[
- SE(\hat\beta_1)=\sqrt{\frac{s_e^2}{\sum_i(x_i-\bar{x})^2}},\quad
- \hat\beta_1\pm t_{0.975,n-2}SE(\hat\beta_1).
-\]
 The standard error is 0.173 and the interval is $[-1.208,-0.484]$ percentage
 points per 10,000 euros. Under the model assumptions, the interval gives a range
 of slope values compatible with the observations at the 95\% confidence level.
@@ -371,12 +401,7 @@ Figure~\ref{fig:regression-ci} shows a separate pointwise 95\% confidence band
 for the mean share at each GDP value. It is not a prediction interval for individual
 territories and does not provide simultaneous 95\% coverage of the entire line.
 The band becomes wider away from the mean GDP. Bolzano/Bozen is labelled because
-its influence is examined below. For a GDP value $x_0$, the band is calculated as
-\[
- \hat y(x_0) \pm t_{0.975,n-2}s_e
- \sqrt{\frac{1}{n}+\frac{(x_0-\bar x)^2}{\sum_i(x_i-\bar x)^2}}.
-\]
-These intervals rely on the same conventional OLS assumptions discussed below.
+its influence is examined below.
 
 \begin{figure}[htbp]
 \centering
@@ -386,24 +411,14 @@ These intervals rely on the same conventional OLS assumptions discussed below.
 \end{figure}
 
 \medskip\noindent\textbf{Hypothesis test and $p$-value.}
-For the null hypothesis $H_0\colon\beta_1=0$, the test statistic and two-sided
-$p$-value are
-\[
- t_{\rm obs}=\frac{\hat\beta_1}{SE(\hat\beta_1)},\qquad
- p=2P(T_{n-2}\geq |t_{\rm obs}|).
-\]
-Here $T_{n-2}$ follows a $t$ distribution with $n-2$ degrees of freedom.
 The result is $t(19)=-4.89$ and $p\approx 0.00010$. If the null hypothesis and
 the model assumptions were correct, the probability of a result at least as
 extreme as the observed one would be about 0.01\%. This does not give the
 probability that the null hypothesis is true.
 
 \medskip\noindent\textbf{Explained variation.}
-The coefficient of determination is
-\[
- R^2=1-\frac{\sum_i e_i^2}{\sum_i(y_i-\bar{y})^2}=0.557.
-\]
-The fitted line explains about 56\% of the observed variation in territorial shares,
+The coefficient of determination is $R^2=0.557$. The fitted line explains about
+56\% of the observed variation in territorial shares,
 not necessarily in other populations or years.
 
 \medskip\noindent\textbf{Sensitivity to Bolzano/Bozen.}
@@ -412,58 +427,6 @@ sensitivity check, excluding it gives a slope of $-0.504$ and a 95\% confidence
 interval of $[-0.841,-0.167]$ ($n=20$). The negative slope remains, but its
 estimated magnitude becomes smaller. The main analysis retains Bolzano/Bozen.
 Its exclusion is only a comparison, not a correction for an identified error.
-
-\medskip\noindent\textbf{Interpretation and assumptions.}
-The model assumes that the mean share follows a straight line as GDP per capita
-changes over the observed range. The conventional confidence intervals and $p$-value
-also rely on independent errors with constant variance and, for exact inference in
-this small sample, normally distributed errors. Normality is not needed simply to
-calculate the OLS line. These assumptions have not been established by the current
-analysis. The shares are bounded and close to 100\%, and neighbouring territories
-may have related errors, which could affect the usual uncertainty estimates.
-
-The dataset covers the 21 selected Italian territorial units rather than a random
-sample of territories. The line and $R^2$ describe these observed units in 2023.
-The interval and $p$-value describe uncertainty only under a hypothetical statistical
-model for the data, not sampling uncertainty from randomly selecting these territories.
-The wider population or process to which the model would generalise has not been
-specified. Therefore, these inferential quantities are exploratory and should be
-interpreted with caution, not as evidence of a causal effect. Calculations are
-reproduced by \texttt{scripts/regression\_analysis.py}.
-
-\FloatBarrier
-\section{Results and Findings}
-
-\noindent\textbf{Initial hypothesis and result.}
-The initial hypothesis proposed an association between GDP per capita and the
-share of retail micro-enterprises across territories, without specifying its
-direction. The null hypothesis stated that there was no linear association. In the
-2023 data, the estimated association is negative: territories with higher GDP per
-capita tend to have lower shares of retail enterprises with 0--9 persons employed.
-The full model estimates a difference of $-0.846$ percentage points in the share
-for a 10,000-euro difference in GDP per capita. Its 95\% confidence interval is
-$[-1.208,-0.484]$, and the conventional two-sided $p$-value is approximately
-0.00010. Under the assumptions of the model, this provides evidence against the
-null hypothesis of zero linear association. It does not prove that the relationship
-could not arise by chance or that higher GDP causes the lower share.
-
-\medskip\noindent\textbf{Main interpretation.}
-The negative trend is an observed pattern across these territories in 2023.
-Nevertheless, there is substantial dispersion around the fitted line. The residual
-plot shows some negative residuals at lower GDP values and several positive ones
-in the middle and upper range, while the highest-GDP observation has a large
-negative residual. This raises a question about how well a straight line represents
-the association. With only 21 observations, it is difficult to assess the shape
-reliably or fit a more complex relationship with confidence. The scatter of residuals
-alone does not establish that the linear model is invalid.
-
-The result is also sensitive to Bolzano/Bozen. When it is excluded as a comparison,
-the estimated slope remains negative but changes to $-0.504$ percentage points
-per 10,000 euros. The main estimate retains all territories. The conventional
-interval and $p$-value rely on model assumptions that have not been established,
-and the territories were not randomly sampled. The finding is therefore best
-understood as an exploratory association, not proof that chance or other
-explanations can be ruled out.
 
 \subsection{Limitations}
 
@@ -474,32 +437,77 @@ the share of micro-enterprises, but are not measured in the current dataset. The
 will therefore describe an association between territories, not a causal effect or a
 relationship established for individual enterprises.
 
+The 21 territories are not a random sample. The confidence interval and $p$-value
+describe uncertainty under a hypothetical statistical model rather than uncertainty
+from randomly selecting territories. The wider population or process to which that
+model would generalise has not been specified. Neighbouring territories may have
+related errors, and shares are bounded and close to 100\%. Together with the residual
+pattern and small number of observations, these limitations make the inferential
+results exploratory and make more complex relationships difficult to assess reliably.
+
 Enterprise counts refer to the location of the enterprise, which is not necessarily the
 location of each shop. Having fewer than 10 persons employed does not establish that an
 enterprise is independently owned. GDP per capita is measured in current euros and is not
 adjusted for regional price differences. Finally, Trento and Bolzano/Bozen are represented
 separately rather than as the combined Trentino-Alto Adige region.
 
+\FloatBarrier
 \section{Bibliography}
 
-\begin{enumerate}
-\item\label{ref:italy-map} Pizzuti, C., Socievole, A., Prasse, B. and Van Mieghem, P. (2020) `Network-based prediction of COVID-19 epidemic spreading in Italy', \textit{Applied Network Science}, 5, article 91, Figure 1. doi: \href{https://doi.org/10.1007/s41109-020-00333-8}{10.1007/s41109-020-00333-8}. Image available at: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC7670995/figure/Fig1/} (Accessed: 5 December 2026). Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\begin{list}{}{\setlength{\leftmargin}{0pt}\setlength{\itemindent}{0pt}}
+\item Eurostat (n.d.-a) \textit{Gross domestic product (GDP) at current market prices by NUTS 2 region} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10R_2GDP} (Accessed: 5 December 2026).
 
-\item\label{ref:gdp} Eurostat (n.d.-a) \textit{Gross domestic product (GDP) at current market prices by NUTS 2 region} [Dataset]. Available at: \url{https://doi.org/10.2908/NAMA_10R_2GDP} (Accessed: 5 December 2026).
+\item Eurostat (n.d.-b) `Businesses in distributive trade sector', \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).
 
-\item\label{ref:eurostat-trade} Eurostat (n.d.-b) `Businesses in distributive trade sector'. \textit{Statistics Explained}. Available at: \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_distributive_trade_sector} (Accessed: 5 December 2026).
+\item Hopenhayn, H.A. (2016) `Firm size and development', \textit{Economía LACEA Journal}, 17(1), pp. 27--49. Available at: \url{https://doi.org/10.31389/eco.44} (Accessed: 6 December 2026).
 
-\item\label{ref:istat} ISTAT (n.d.) \textit{Enterprises and persons employed: Size class and economic activity by territory} [Dataset]. Available at: \url{https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/183_277_DF_DICA_ASIAUE1P_5/1.0} (Accessed: 5 December 2026).
+\item ISTAT (n.d.) \textit{Enterprises and persons employed: Size class and economic activity by territory} [Dataset]. Available at: \url{https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/183_277_DF_DICA_ASIAUE1P_5/1.0} (Accessed: 5 December 2026).
 
-\item\label{ref:oecd} OECD (2026) \textit{Local Retail, Global Trends: How Digital, Green and Skills Shifts in the EU are Reshaping SMEs in Towns and Cities}. Paris: OECD Publishing. Available at: \url{https://doi.org/10.1787/55e2edec-en} (Accessed: 5 December 2026).
+\item OECD (2026) \textit{Local Retail, Global Trends: How Digital, Green and Skills Shifts in the EU are Reshaping SMEs in Towns and Cities}. Paris: OECD Publishing. Available at: \url{https://doi.org/10.1787/55e2edec-en} (Accessed: 5 December 2026).
 
-\item\label{ref:rizzica} Rizzica, L., Roma, G. and Rovigatti, G. (2020) \textit{The effects of shop opening hours deregulation: Evidence from Italy}. Bank of Italy, Working Paper No. 1281. Available at: \url{https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1281/en_tema_1281.pdf} (Accessed: 5 December 2026).
+\item Pizzuti, C., Socievole, A., Prasse, B. and Van Mieghem, P. (2020) `Network-based prediction of COVID-19 epidemic spreading in Italy', \textit{Applied Network Science}, 5, article 91, Figure 1. Available at: \url{https://doi.org/10.1007/s41109-020-00333-8} (Accessed: 5 December 2026). The \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC7670995/figure/Fig1/}{map} is reproduced under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
 
-\item\label{ref:schivardi} Schivardi, F. and Viviano, E. (2011) `Entry barriers in retail trade', \textit{The Economic Journal}, 121(551), pp. 145--170. doi: \href{https://doi.org/10.1111/j.1468-0297.2009.02348.x}{10.1111/j.1468-0297.2009.02348.x}.
+\item Rizzica, L., Roma, G. and Rovigatti, G. (2020) \textit{The effects of shop opening hours deregulation: Evidence from Italy}. Bank of Italy, Working Paper No. 1281. Available at: \url{https://www.bancaditalia.it/pubblicazioni/temi-discussione/2020/2020-1281/en_tema_1281.pdf} (Accessed: 5 December 2026).
 
-\item\label{ref:viviano} Viviano, E. (2008) `Entry regulations and labour market outcomes: Evidence from the Italian retail trade sector', \textit{Labour Economics}, 15(6), pp. 1200--1222. Available at: \url{https://ideas.repec.org/a/eee/labeco/v15y2008i6p1200-1222.html} (Accessed: 5 December 2026).
-\end{enumerate}
+\item Schivardi, F. and Viviano, E. (2011) `Entry barriers in retail trade', \textit{The Economic Journal}, 121(551), pp. 145--170. Available at: \url{https://doi.org/10.1111/j.1468-0297.2009.02348.x} (Accessed: 6 December 2026).
+
+\item Viviano, E. (2008) `Entry regulations and labour market outcomes: Evidence from the Italian retail trade sector', \textit{Labour Economics}, 15(6), pp. 1200--1222. Available at: \url{https://ideas.repec.org/a/eee/labeco/v15y2008i6p1200-1222.html} (Accessed: 6 December 2026).
+\end{list}
 
 \section{AI Disclosure}
+
+The assistance included brainstorming the research question and possible datasets 
+based on my personal experience, and explaining
+statistical concepts and in some parts for filling the report with calculated values 
+(for example after describtive statistics or regression patameters). 
+AI also helped develop the Python code templates and fully created the script for checking
+the data for duplicates, missing values and other consistency issues.
+Sometimes I asked questions like "What should be included in the 
+descriptive analysis?", because it was my first time doing this. And, of course, the LaTeX 
+document report body, structure and aesthetics was made by AI. LaTeX is good, but with AI 
+it is way faster, troubleshooting of LaTeX is a torture.
+
+As I already mentioned, I used AI for practically every step, but I ruled the process, 
+the direction, argued with AI and made the final decisions. I am responsible for the submitted 
+work and for being able to explain and defend it. 
+
+Selected requests are recorded in English in \texttt{AI\_PROMPTS.md} at the root
+of the submitted project folder. Some of them are listed below:
+\begin{itemize}
+\item ``I am an international student in Italy and do not yet know much about the country, 
+including its social and political life. Suggest ten project ideas and suitable public, 
+ideally well-cited datasets of an appropriate size for a student project. 
+I would like research questions that help me understand current processes in Italy. 
+As I understand it, scientific novelty is not expected for this project.''
+\item ``Let's focus more on italy and italian regions distribution by local gdp or how it is called. We 
+already now some about italy and the whole eu and the percentage of data across different countries, 
+but maybe it is better to focus more on italian datasets if there are some. Investigate if there are 
+any official datasets about trade sector during the last 6 years.''
+\item ``Create a python script to check if the table has 21 italian areas without duplications, check 
+that everything reffer to 2023 because the second datasets has obly this one, and that 
+required values are not NA, also check that the data are adequate. the number of all enterprises should be 
+bigger than the amount of small enterpeises, gdp is positive, etc. Run the script and write the results 
+straight to report in "methods" section. also add this prompt to md file.''
+\end{itemize}
 
 \end{document}
