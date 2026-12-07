@@ -115,8 +115,8 @@ def main():
     territory_bar_plot(data, GDP, "GDP per capita (current euros per inhabitant)",
                        "GDP per capita by territory, 2023", GDP_FIGURE_PATH)
     territory_bar_plot(data, SHARE, "Retail enterprises with 0–9 persons employed (%)",
-                       "Share of small retail enterprises by territory, 2023 (axis starts at 90%)",
-                       SHARE_FIGURE_PATH, y_limits=(90, 100))
+                       "Share of small retail enterprises by territory, 2023",
+                       SHARE_FIGURE_PATH, y_limits=(0, 100))
     print(f"GDP chart saved to: {GDP_FIGURE_PATH}")
     print(f"Retail share chart saved to: {SHARE_FIGURE_PATH}")
 
