@@ -40,6 +40,15 @@ def descriptive_table(data):
     """
     # TODO: Select the two columns and calculate statistics using pandas.
     return data[[GDP, SHARE]].agg(["count", "mean", "median", "std", "min", "max"])
+    ''' how the table will look like:
+            gdp_eur_per_capita  share_0_9_pct
+    count                21.00          21.00
+    mean             35,776.19          96.57
+    median           37,400.00          96.88
+    std              10,485.08           1.19
+    min              21,200.00          92.49
+    max              61,500.00          97.94
+    '''      
 
 
 def extreme_territories(data):
@@ -50,6 +59,12 @@ def extreme_territories(data):
         for label, value in (("minimum", data[column].min()), ("maximum", data[column].max())):
             matches = data.loc[data[column] == value, TERRITORY]
             print(f"{column} {label}: {', '.join(matches)} ({value:,.2f})")
+    '''
+    gdp_eur_per_capita minimum: Calabria (21,200.00)
+    gdp_eur_per_capita maximum: Bolzano/Bozen (61,500.00)
+    share_0_9_pct minimum: Bolzano/Bozen (92.49)
+    share_0_9_pct maximum: Molise (97.94)
+    '''
 
 
 def scatter_plot(data, output_path, regression=False):

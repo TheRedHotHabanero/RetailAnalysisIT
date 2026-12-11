@@ -50,6 +50,7 @@ def residual_plot(data, output_path):
     residuals = y - (fit.intercept + fit.slope * x)
     figure, axis = plt.subplots(figsize=(8, 5))
     axis.scatter(x, residuals, alpha=0.8)
+    #horizontal line at zero to indicate where residuals would be if the model fit perfectly
     axis.axhline(0, color="darkred", linestyle="--", label="Zero residual")
     axis.set_xlabel("GDP per capita (current euros per inhabitant)")
     axis.set_ylabel("Residual (percentage points)")
@@ -67,6 +68,10 @@ def summarize(data, label):
     y = data[SHARE]
     fit = stats.linregress(x, y)
     degrees_of_freedom = len(data) - 2
+
+    # ppf is percent point function, the inverse of cdf: for a given probability, 
+    # return the corresponding value
+    # and 0.975 instead 0.95 is used because of two-sided test tail
     critical = stats.t.ppf(0.975, degrees_of_freedom)
     lower = fit.slope - critical * fit.stderr
     upper = fit.slope + critical * fit.stderr
@@ -82,6 +87,9 @@ def summarize(data, label):
 def main():
     data = load_data(DATA_PATH)
     summarize(data, "All territories")
+
+    # sensitivity check excluding Bolzano/Bozen, which is an outlier in both 
+    # GDP and share of small retail enterprises
     without_bolzano = data.loc[data[TERRITORY] != "Bolzano/Bozen"]
     if len(without_bolzano) != len(data) - 1:
         raise ValueError("Expected exactly one Bolzano/Bozen observation")

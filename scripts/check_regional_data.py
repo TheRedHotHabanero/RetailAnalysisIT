@@ -16,6 +16,20 @@ STATUSES = ("small_status", "total_status", "gdp_status")
 def main():
     with PATH.open(encoding="utf-8", newline="") as file:
         reader = csv.DictReader(file)
+        # for exmaple for lombardia it will be
+        # {
+        # "territory": "Lombardia",
+        # "istat_code": "ITC4",
+        # "eurostat_code": "ITC4",
+        # "year": "2023",
+        # "enterprises_0_9": "65851",
+        # "enterprises_total": "68308",
+        # "share_0_9_pct": "96.5",
+        # "small_status": "",
+        # "total_status": "",
+        # "gdp_eur_per_capita": "40000",
+        # "gdp_status": ""
+        # }
         missing_columns = set(REQUIRED + STATUSES) - set(reader.fieldnames or [])
         if missing_columns:
             raise ValueError(f"Missing columns: {sorted(missing_columns)}")
@@ -26,6 +40,8 @@ def main():
     actual = [(r["territory"], r["istat_code"], r["eurostat_code"]) for r in rows]
     if len(rows) != len(REGIONS) or set(actual) != expected:
         errors.append("Territory rows do not match the expected list")
+
+    # check for duplicate values in the territory, istat_code, and eurostat_code columns
     for column in ("territory", "istat_code", "eurostat_code"):
         if any(count > 1 for count in Counter(r[column] for r in rows).values()):
             errors.append(f"Duplicate values in {column}")

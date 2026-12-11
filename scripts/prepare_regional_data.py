@@ -54,6 +54,12 @@ def read_enterprises():
 
         # Convert XML attributes id and value into a dictionary of "characteristic name: code".
         dims = {item.get("id"): item.get("value") for item in key}
+        # for exmaple, for Lombardia it will be 
+        # {
+        # "REF_AREA": "ITC4", 
+        # "PERS_EMPL_SIZE_CLASS": "W0_9"
+        # "ECONOMIC_ACTIVITY_NACE_2007": "47"....}
+
 
         for obs in (child for child in series if local_name(child) == "Obs"):
             # Collect the values of the immediate child elements of the observation.
@@ -63,7 +69,13 @@ def read_enterprises():
                 # collecting additional attributes of the observation, including possible status.
                 flags = {item.get("id"): item.get("value") for item in obs.iter() if local_name(item) == "Value"}
                 #keys - territory and size; values - number of enterprises and status.
-                values[(dims["REF_AREA"], dims["PERS_EMPL_SIZE_CLASS"])] = (fields.get("ObsValue"), flags.get("OBS_STATUS", ""))
+                values[(dims["REF_AREA"], 
+                        dims["PERS_EMPL_SIZE_CLASS"])] = (
+                            fields.get("ObsValue"), 
+                            flags.get("OBS_STATUS", ""))
+            # For exmaple for lombardia and small enterprises it will be
+            # values[("ITC4", "W0_9")] = ("65851", "")
+            # values[("ITC4", "TOTAL")] = ("68308", "")
     return values
 
 
